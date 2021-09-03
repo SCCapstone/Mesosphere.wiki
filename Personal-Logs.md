@@ -1,0 +1,1 @@
+Links to each members personal logs (will be added as pages appear):
