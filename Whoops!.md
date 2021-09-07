@@ -1,1 +1,1 @@
-The page you're attempting to navigate to doesn't exist yet.  If you think it should, why not [make it](https://github.com/SCCapstone/CSCE490-Untitled/wiki/_new)? (✿◠‿◠)
+The page you're attempting to navigate to doesn't exist yet.  If you think it should, why not [make it](https://github.com/SCCapstone/CSCE490-Untitled/wiki/_new)? ♪(✿◡‿◡)
