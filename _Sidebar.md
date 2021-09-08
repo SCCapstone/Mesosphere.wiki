@@ -3,8 +3,8 @@
 ## Team Information
 * [Organization](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Team-Organization)
 ### Logs
-* [Adam](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Whoops!)
-* [Carleigh](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Whoops!)
+* [Adam](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Adam-Personal-Log)
+* [Carleigh](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Carleigh-Personal-Log)
 * [Cole](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Cole-Personal-Log)
 * [Divine](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Divine-Weekly-Log)
 * [Kevin](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Prince-Personal-Log)
@@ -12,8 +12,8 @@
 ## Project Information
 * [Description](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Project-Description)
 ### Personas
-* [Persona 1](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Whoops!)
-* [Persona 2](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Whoops!)
-* [Persona 3](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Whoops!)
-* [User Stories](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Whoops!)
+* [Persona 1](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Persona-1)
+* [Persona 2](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Persona-2)
+* [Persona 3](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Persona-3)
+* [User Stories](https://github.com/SCCapstone/CSCE490-Untitled/wiki/User-Stories)
 
