@@ -1,1 +1,2 @@
-The page you're attempting to navigate to doesn't exist yet.  If you think it should, why not [make it](https://github.com/SCCapstone/CSCE490-Untitled/wiki/_new)? ♪\\(￣︶￣*\\))
+# 09/08/2021
+Met with team to discuss and coordinate the Personas milestone. We decided how to delegate work and divide it between us!
