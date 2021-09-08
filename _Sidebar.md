@@ -5,7 +5,7 @@
 ### Logs
 * [Adam](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Whoops!)
 * [Carleigh](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Whoops!)
-* [Cole](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Whoops!)
+* [Cole](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Cole-Personal-Log)
 * [Divine](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Divine-Weekly-Log)
 * [Kevin](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Prince-Personal-Log)
 
