@@ -12,8 +12,8 @@
 ## Project Information
 * [Description](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Project-Description)
 ### Personas
-* [Persona 1](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Persona-1)
-* [Persona 2](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Persona-2)
-* [Persona 3](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Persona-3)
-* [User Stories](https://github.com/SCCapstone/CSCE490-Untitled/wiki/User-Stories)
+* [Persona 1]()
+* [Persona 2]()
+* [Persona 3]()
+* [User Stories]()
 
