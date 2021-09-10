@@ -1,1 +1,1 @@
-User stories go here!  Just edit the page.
+As Thomas, I want an API so that I can view my usage metrics and count how many people pass by me to measure promotion efficacy.
