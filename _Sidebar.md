@@ -13,5 +13,5 @@
 * [Description](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Project-Description)
 ### Personas
 * [Persona 1 (Thomas)](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Persona-1)
-* [User Stores](https://github.com/SCCapstone/CSCE490-Untitled/wiki/User-Stories)
+* [User Stories](https://github.com/SCCapstone/CSCE490-Untitled/wiki/User-Stories)
 
