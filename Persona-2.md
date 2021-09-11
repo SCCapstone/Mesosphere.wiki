@@ -1,1 +1,1 @@
-![](https://thispersondoesnotexist.com/image)
+https://thispersondoesnotexist.com/image
