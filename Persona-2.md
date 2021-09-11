@@ -1,3 +1,10 @@
+
+Christina, Retail Business Owner, 32 years old
+
+
+*Find picture*
+
+
 Christina is a 32 year old, retail manager of her own boutique, looking to expand clients and connect with her current regulars at her boutique. To do this, she is looking into app options that would allow her to branch out from her usual regulars and attract more age groups as well. 
 
 Christina's weaknesses within her business are:
