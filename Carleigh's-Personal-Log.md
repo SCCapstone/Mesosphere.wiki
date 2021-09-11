@@ -1,3 +1,4 @@
+
 The previous week -- 8/30-9/5, we basically convened to discuss our project idea and really get a rough basis down for what we would like to create our project on and got to know one another.
 
 This week -- 9/6-9/12, we delegated assignments within the Personas and Personal Stories and got to work with developing these sections of our project so that we could get it all done and set up a date (today - 9/11) to go over our individual Personas and Personal stories for proofing before submitting our deliverable by the due date. 
