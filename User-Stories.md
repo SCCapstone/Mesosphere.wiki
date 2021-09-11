@@ -1,6 +1,6 @@
 As Thomas, I want an API so that I can view my usage metrics and count how many people pass by me to measure promotion efficacy.
 
-As Thomas, I want the ability to add users to my network via my friend's networks.  I'm always looking for opportunities to connect to new people, and I need to be able to add users without having to organize a meeting time that works within our busy schedules.
+As Thomas, I want the ability to add users to my network via my friend's networks.  I'm always looking for opportunities to connect to new people, and I need to be able to add users without having to organize a meeting time that works within our busy schedules.  Friends of friends are friends of mine!
 
 As Christina, I want to be able to introduce myself to more customers so that I can increase my business and my number of customers! It is also very hard for me to put myself out of my comfort zone so I want an app that allows me to give an introduction before I get to meet someone in person! I'd love to portray myself in a certain way that is hard for me to articulate when I first meet a customer.
 
