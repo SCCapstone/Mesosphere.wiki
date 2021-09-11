@@ -1,1 +1,3 @@
 As Thomas, I want an API so that I can view my usage metrics and count how many people pass by me to measure promotion efficacy.
+
+As Christina, I want to be able to introduce myself to more customers so that I can increase my business and my number of customers! It is also very hard for me to put myself out of my comfort zone so I want an app that allows me to give an introduction before I get to meet someone in person! I'd love to portray myself in a certain way that is hard for me to articulate when I first meet a customer.
