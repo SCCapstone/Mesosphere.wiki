@@ -4,7 +4,7 @@
 * [Organization](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Team-Organization)
 ### Logs
 * [Adam](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Adam-Personal-Log)
-* [Carleigh](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Carleigh-Personal-Log)
+* [Carleigh](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Carleigh's-Personal-Log)
 * [Cole](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Cole-Personal-Log)
 * [Divine](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Divine-Weekly-Log)
 * [Kevin](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Prince-Personal-Log)
