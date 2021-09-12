@@ -5,3 +5,5 @@ As Thomas, I want the ability to add users to my network via my friend's network
 As Christina, I want to be able to introduce myself to more customers so that I can increase my business and my number of customers! It is also very hard for me to put myself out of my comfort zone so I want an app that allows me to give an introduction before I get to meet someone in person! I'd love to portray myself in a certain way that is hard for me to articulate when I first meet a customer.
 
 As Christina, I want to be able to configure how far away someone has to be to see my posts so that I can reach a larger section of the city and gain new clients!  Then again, it would be nice to be able to reduce the broadcasting range when I'm using the app for a more personal purpose.
+
+As \<Name\>, I want to be able to block or remove people from my network.  The whole appeal of this application to me is to be able to make or join fun and engaging communities and to do that, I need to be able to choose who gets to be a part of my circle.
