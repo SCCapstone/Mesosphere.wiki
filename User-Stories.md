@@ -14,3 +14,5 @@ As **Viewer Valeria**, I want to be able to view what other people are posting o
 
 As **Accidental Typo Adam**, I want to be able to subtuly delete things I put on social media when I embarrass myself. Sometimes I misspell things terribly wrong, regret an unfunny joke, make a friend uncomfortable, or mix up Finn and Jake's names causing twenty plus friends to spam me to tell me I made an obvious mistake.
 
+As **"Check This Out" Chad**, I want to be able to tell people to "check out" something funny I posted really quickly. I care that they can see it on their own phone AND I can view it in my own post history to make sure no one is excluded from my hilarious joke.
+
