@@ -22,3 +22,4 @@ As **Introverted Isla**, I like having friends, I just don't like asking for peo
 
 As **Giant Group Jeremy**, I'm part of a large group of people like a sport's team, fraternity, or lecture hall. I want the ability to add people that are within my re-sizable area so I can reach-out to people within my group, or in a place with a central common interest.
 
+As **Lurker Larry**, I don't like posting on social media, but I do like looking at other's posts and interactions. I want the ability to do almost nothing with the app. I want to be able to set a privacy setting that only specifically accepts invites from people I reach-out to myself.
