@@ -6,7 +6,7 @@ I did nothing to contribute directly during the week but attend and discuss at t
 
 I forced myself to use Github as code control for my csce350 homework. It was a personal learning experience that has given me the start of a new personal skill I will need for this project.
 
-On the weekend, I caught up to reading information about the class, reading information from my teammates, and writing this log. Thank you Dr. Vidal for the issue tag, or else I may have fallen farther behind.
+On the weekend, I caught up to reading information about the class, reading information from my teammates, and writing this log. Thank you Dr. Vidal for the issue tag, or else I may have fallen farther behind. I also added some documentation issues to discuss later with my team, and wrote some User Personas that would be useful for the project.
 -Gazdecki
 
 # 08/19-09/05, Previous Academic Weeks
