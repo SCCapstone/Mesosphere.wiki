@@ -16,3 +16,5 @@ As **Accidental Typo Adam**, I want to be able to subtuly delete things I put on
 
 As **"Check This Out" Chad**, I want to be able to tell people to "check out" something funny I posted really quickly. I care that they can see it on their own phone AND I can view it in my own post history to make sure no one is excluded from my hilarious joke.
 
+As **Busy Benedict**, I'm constantly running around and on a tight schedule. I want to be able to quickly connect and network with people in some way when I'm not there. How am I supposed to meet my neighbors with a nineteen hour school schedule with a part time job?
+
