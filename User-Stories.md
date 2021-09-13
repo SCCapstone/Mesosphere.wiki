@@ -7,3 +7,5 @@ As Christina, I want to be able to introduce myself to more customers so that I 
 As Christina, I want to be able to configure how far away someone has to be to see my posts so that I can reach a larger section of the city and gain new clients!  Then again, it would be nice to be able to reduce the broadcasting range when I'm using the app for a more personal purpose.
 
 As \<Name\>, I want to be able to block or remove people from my network.  The whole appeal of this application to me is to be able to make or join fun and engaging communities and to do that, I need to be able to choose who gets to be a part of my circle.
+
+As Jonathan, I want to be able to edit my privacy settings so that only students who are in my friend's network are able to add me. I want to find my kind of people, and only align myself with them without the fear of others intruding.
