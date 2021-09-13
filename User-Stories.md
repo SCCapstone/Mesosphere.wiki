@@ -19,3 +19,6 @@ As **"Check This Out" Chad**, I want to be able to tell people to "check out" so
 As **Busy Benedict**, I'm constantly running around and on a tight schedule. I want to be able to quickly connect and network with people in some way when I'm not there. How am I supposed to meet my neighbors with a nineteen hour school schedule with a part time job?
 
 As **Introverted Isla**, I like having friends, I just don't like asking for people to be my friend. I don't want to ask someone for their phone number because that's too awkward, but I like talking to people around me. I want someway to interact with people that I see a lot without the need to ask them to take action.
+
+As **Giant Group Jeremy**, I'm part of a large group of people like a sport's team, fraternity, or lecture hall. I want the ability to add people that are within my re-sizable area so I can reach-out to people within my group, or in a place with a central common interest.
+
