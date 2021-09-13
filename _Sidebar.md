@@ -14,5 +14,6 @@
 ### Personas
 * [Persona 1 (Thomas)](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Persona-1)
 * [Persona 2 (Christina)](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Persona-2)
+* [Persona 3 (Jonathan)](https://github.com/SCCapstone/Mesosphere/wiki/Persona-3-(Jonathan))
 * [User Stories](https://github.com/SCCapstone/CSCE490-Untitled/wiki/User-Stories)
 
