@@ -8,3 +8,5 @@ Thomas has a Master's degree in Market Analytics from the University of Chicago.
 ### Goals: 
 - Connect with people around him.
 - Better understand the social environment and up-and-coming new places in his city.
+
+With Mesosphere, Thomas hopes to better engage with the space around him and learn how local distribution of information can be extrapolated to larger, encompassing media markets.
