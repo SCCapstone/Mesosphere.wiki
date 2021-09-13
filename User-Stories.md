@@ -11,3 +11,5 @@ As \<Name\>, I want to be able to block or remove people from my network.  The w
 As Jonathan, I want to be able to edit my privacy settings so that only students who are in my friend's network are able to add me. I want to find my kind of people, and only align myself with them without the fear of others intruding.
 
 As **Viewer Valeria**, I want to be able to view what other people are posting on social media. Whether I'm procrastinating my homework, board on class, messaging people, or wondering what someone is up to. Being able to interact with or see others is important to me.
+
+As **Accidental Typo Adam**, I want to be able to subtuly delete things I put on social media when I embarrass myself. Sometimes I misspell things terribly wrong, regret an unfunny joke, make a friend uncomfortable, or mix up Finn and Jakes name have twenty plus friends spamming me to tell me I made a dumb mistake.
