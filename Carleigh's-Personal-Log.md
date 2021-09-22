@@ -7,3 +7,7 @@ We delegated assignments within the Personas and Personal Stories and got to wor
 Me personally, I was tasked with creating one persona and coming up with a personal story about 'Posting myself' within the app. In other words, my personal story option surrounded creating a personal story about a person who wants the feature of posting themselves as a 'node' of our app to introduce themselves to others. I just gave a broad summary of what this person would expect about the feature and why they wanted it. Aside, to create my persona wiki page, I based it around a professor who wants to connect with other professors as well as their students. Be it posting tips about homework and assignments or just generally getting to know them better as a whole to promote communication and a healthy relationship. 
 
 # 9/13-9/19
+We worked on delegating the screen designs and agreed to check-in on one another's progress throughout the week since we have more time to accomplish the Design Milestone. 
+
+# 9/20-9/26
+This week, we have worked on our screen designs -- mine being the User Storage and Posting -- and met this week to discuss any changes needed to be made to the different screens and make sure they were concise, aesthetically pleasing and correct! We also confirmed our color palette for Mesophere!
