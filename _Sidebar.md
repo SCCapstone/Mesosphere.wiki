@@ -17,8 +17,8 @@
 * [Persona 3 (Jonathan)](https://github.com/SCCapstone/Mesosphere/wiki/Persona-3-(Jonathan))
 * [User Stories](https://github.com/SCCapstone/CSCE490-Untitled/wiki/User-Stories)
 ### Screens
+* [Master Design]()
 * [User Screens]()
 * [Network Screens]()
 * [Friends Screens]()
 * [Post Screens]()
-* [Misc Screens]()
