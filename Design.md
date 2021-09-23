@@ -1,3 +1,5 @@
 The main mode of transportation between screens in our app will be through a **Bottom Bar**.  As such, we're going to organize our screens into a similar setup:
 
 \[ [User](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens) \| [Network](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens)  \| [Friends]() \| [Post]() \]
+
+A user will typically land on the _User_ Screen.
