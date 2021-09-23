@@ -20,5 +20,5 @@
 * [Master Design](https://github.com/SCCapstone/Mesosphere/wiki/Design)
 * [User Screens](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens)
 * [Network Screens](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens)
-* [Friends Screens]()
+* [Friends Screens](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens)
 * [Post Screens]()
