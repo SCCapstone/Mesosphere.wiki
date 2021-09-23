@@ -1,5 +1,8 @@
+# 09/20-09/26
+Discord made me reinstall for my system...
+
 # 09/13-09/19, Full Academic Week 4
-(to be written by Future Adam)
+Nothing for this project. Robotics lab, sucked >10 hours of my life away this week. Also Advanced Algorithms forcing me to review 
 
 # 09/06-09/12, Full Academic Week 3
 I did nothing to contribute directly during the week but attend and discuss at the planned team meetings. I did miss the one on Tuesday night due to falling asleep after work.
