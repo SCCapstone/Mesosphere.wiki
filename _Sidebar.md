@@ -21,4 +21,4 @@
 * [User Screens](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens)
 * [Network Screens](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens)
 * [Friends Screens](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens)
-* [Post Screens]()
+* [Post Screens](https://github.com/SCCapstone/Mesosphere/wiki/Post-Screens)
