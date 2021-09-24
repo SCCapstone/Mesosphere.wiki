@@ -1,11 +1,11 @@
 # Network Screen - Network View
-![image](https://user-images.githubusercontent.com/55566622/134437685-ec6c842b-50de-4b07-bf2c-dc26ed7b507c.png)
+![image](https://user-images.githubusercontent.com/55566622/134437685-ec6c842b-50de-4b07-bf2c-dc26ed7b507c.png)  
 This screen is intended to be a graphical representation of your network!  Ideally, it'll show all nodes you're connected to and have some way to display what the type of connection is (as indicated by the radius above).  Nodes can be zoomed in on to view the most recent post, and the eye icon can be selected to visit the expanded user view (to be linked), while view post can be pushed to visit expanded post view (to be linked).
 
 Ideally, this would be drawn consistently each time, so users could memorize the "shape" of their network, and use the screen for faster navigation
 **NOTE:**  While I like this screen conceptually, it's probably the most "noodley" of everything we have planned.  If anything is going to be cut from the app before release, this screen is my top candidate.  
 
 # Network Screen - Post View
-![image](https://user-images.githubusercontent.com/55566622/134437699-9ccb4509-fc91-4946-964a-f819e774f469.png)
+![image](https://user-images.githubusercontent.com/55566622/134437699-9ccb4509-fc91-4946-964a-f819e774f469.png)  
 This screen is your more standard, traditional view of all posts on your phone, a la Twitter.  Posts are sorted chronologically and can be pressed to "focus" on, bringing users to the expanded post view (to be linked).  Icons and usernames can be pushed to visit the expanded user view (to be linked).  
 Functionally, very similar to Network View, but less graphic and more sorted.
