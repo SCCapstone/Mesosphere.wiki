@@ -1,3 +1,10 @@
+### Week of 9/19/2021
+* Defined Network Screens
+* Set up Design wiki pages 
+
+### Week of 9/12/2021
+* Helped define screens at team meeting (kevin screen dream machine)
+
 ### Week of 9/05/2021
 * Started personal research repo: https://github.com/KTPrince/m3-KTPrince
 * Experimented with React-Native and Expo CLI.  Finished Expo CLI basic tutorial for web app functionality.
