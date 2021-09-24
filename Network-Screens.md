@@ -7,5 +7,4 @@ Ideally, this would be drawn consistently each time, so users could memorize the
 
 # Network Screen - Post View
 ![image](https://user-images.githubusercontent.com/55566622/134437699-9ccb4509-fc91-4946-964a-f819e774f469.png)  
-This screen is your more standard, traditional view of all posts on your phone, a la Twitter.  Posts are sorted chronologically and can be pressed to "focus" on, bringing users to the expanded post view (to be linked).  Icons and usernames can be pushed to visit the expanded user view (to be linked).  
-Functionally, very similar to Network View, but less graphic and more sorted.  One can navigate to _Network View_ using the top bar, see above.
+This screen is your more standard, traditional view of all posts on your phone, a la Twitter.  Posts are sorted chronologically and can be pressed to "focus" on, bringing users to the expanded post view (to be linked).  Search in this context may incorporate text matching to include not only usernames but post content as well. Icons and usernames can be pushed to visit the expanded user view (to be linked). Functionally, very similar to Network View, but less graphic and more sorted.  One can navigate to _Network View_ using the top bar, see above.  
