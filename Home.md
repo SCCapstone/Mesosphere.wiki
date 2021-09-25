@@ -1,1 +1,5 @@
-Welcome to the CSCE490-Untitled wiki!
+# Mesosphere
+
+## Welcome to the SCCapstone / Mesosphere repo! 
+
+This repository is for an assignment whose details are found [here](https://capstone.cse.sc.edu).
