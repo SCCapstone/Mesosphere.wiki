@@ -1,3 +1,4 @@
+[Return to Main Page](https://github.com/SCCapstone/Mesosphere/wiki/Design)
 # Network Screen - Network View
 ![image](https://user-images.githubusercontent.com/55566622/134437685-ec6c842b-50de-4b07-bf2c-dc26ed7b507c.png)  
 This screen is intended to be a graphical representation of your network!  Ideally, it'll show all nodes you're connected to and have some way to display what the type of connection is (as indicated by the radius above).  A search would bring you to the node of the username you searched, likely via dropdown selection.  Nodes can be zoomed in on to view the most recent post, and the eye icon can be selected to visit the [expanded user view](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile), while view post can be pushed to visit expanded post view (to be linked).  One can navigate to _Post View_ using the top bar, see below.
