@@ -1,5 +1,5 @@
 ### Week of 9/19/2021
-* Defined & Drew Network Screens
+* Defined & Drew Network Screens (Network & Post View)
 * Set up Design wiki pages 
 
 ### Week of 9/12/2021
