@@ -13,6 +13,11 @@ This screen outlines some of the various settings that a user will have access t
 This screen displays some of the metrics that can be collected from app usage and trends in how many nodes join or lose your network, how often you pass by nodes you already have encountered, and, who you interact with the most by node ID, just to list a few data points that can be recorded. From here, the metrics data can be viewed, deleted, and, exported for use.
 
 ***
+![](https://user-images.githubusercontent.com/44673854/134438344-81322c34-3742-4219-b678-f736f3714a2d.png)
+
+This screen features a breakdown of statistics of the user's data storage. It will contain information about how much storage is allotted towards node messaging and how much storage is allotted towards other things like pictures, links, etc. 
+
+***
 
 ![User Screen](https://user-images.githubusercontent.com/18597672/134751864-d25b180a-8752-4627-8c6b-3169d605ae5a.png)
 
