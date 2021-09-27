@@ -12,5 +12,5 @@ This screen is your more standard, traditional view of all posts on your phone, 
 
 
 # Network Screen - Post to Network Mock-Up
-https://user-images.githubusercontent.com/44673854/134438551-2e05e581-ab41-4cbb-9373-3b89f2ca4385.png
+![image](https://user-images.githubusercontent.com/44673854/134438551-2e05e581-ab41-4cbb-9373-3b89f2ca4385.png)
 This screen features a mockup example of a conversation of nodes in their own 'Hub' and how other nodes can reply, like and respond to be apart of the conversation! 
