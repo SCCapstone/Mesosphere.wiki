@@ -1,1 +1,5 @@
-\[ [User](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens) \| [Network](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens)  \| [Friends](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens) \| [Post](https://github.com/SCCapstone/Mesosphere/wiki/Post-Screens) \]
+\[ [User](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens) \| [Network](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens)  \| [Friends](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens) \| [Post](https://github.com/SCCapstone/Mesosphere/wiki/Post-Screens) \]  
+
+### Post to Network
+![image](https://user-images.githubusercontent.com/55566622/134843397-21f28cc0-0cc5-48cb-aa91-e85d0b79568c.png)
+This screen is used to make a new post to your network!  Images can be selected to embed in the post, and a simple text box is used for input.  Additionally, posts can be modified to allow/disallow commenting and reacting, and a dropdown box can be used to display whether the post is for close friends, friends, or friends of friends, inclusively.  The little radii above the box change display to mimic which parts of the network one the post will be visible to.
