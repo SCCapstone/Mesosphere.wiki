@@ -1,4 +1,4 @@
-[Return to Design Page](https://github.com/SCCapstone/Mesosphere/wiki/Design)
+\[ [User](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens) \| [Network](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens)  \| [Friends](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens) \| [Post](https://github.com/SCCapstone/Mesosphere/wiki/Post-Screens) \]
 
 ### Friend's List
 https://user-images.githubusercontent.com/49419110/134599545-fca22e33-8c5e-4c72-ac7b-cb6cc61583ba.png
