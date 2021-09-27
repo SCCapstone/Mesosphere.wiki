@@ -9,3 +9,8 @@ Ideally, this would be drawn consistently each time, so users could memorize the
 # Network Screen - Post View
 ![image](https://user-images.githubusercontent.com/55566622/134437699-9ccb4509-fc91-4946-964a-f819e774f469.png)  
 This screen is your more standard, traditional view of all posts on your phone, a la Twitter.  Posts are sorted chronologically and can be pressed to "focus" on, bringing users to the expanded post view (to be linked).  Search in this context may incorporate text matching to include not only usernames but post content as well. As above, eye icons and usernames can be pushed to visit the [expanded user view](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile). Functionally, very similar to Network View, but less graphic and more sorted.  One can navigate to _Network View_ using the top bar, see above.  
+
+
+# Network Screen - Post to Network Mock-Up
+https://user-images.githubusercontent.com/44673854/134438551-2e05e581-ab41-4cbb-9373-3b89f2ca4385.png
+This screen features a mockup example of a conversation of nodes in their own 'Hub' and how other nodes can reply, like and respond to be apart of the conversation! 
