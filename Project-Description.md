@@ -1,2 +1,6 @@
 # Mesosphere
 Mesosphere is a P2P social media network that uses bluetooth to connect people and build networks via geographical exposure.  Every individual is their own node and voluntarily builds networks of nodes in passing by others and expanding their networks. You only participate in networks and are exposed to nodes you choose. Data you post is compressed, stored, accessed via your phone, offloading the role of a central server across the entire network per each node on demand. Mesosphere will be cross-platform and able to be used on any device capable of supporting HTML5.
+
+## Technology
+
+Mesosphere will be built using the React-Native Javascript library with the Expo framework to create a cross-platform application which can be experienced in any HTML5. The application will be predominantly written in Javascript and HTML. P2P functionality will utilize WebRTC and Bluetooth exchange will invoke the Web Bluetooth API. Firebase is used to coordinate WebRTC signaling and pairing user IDs to end-device network information (IP/ports).
