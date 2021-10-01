@@ -11,7 +11,7 @@
 
 ## Project Information
 * [Description](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Project-Description)
-* [Requirements] (https://github.com/SCCapstone/Mesosphere/wiki/Requirements)
+* [Requirements](https://github.com/SCCapstone/Mesosphere/wiki/Requirements)
 ### Personas
 * [Persona 1 (Thomas)](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Persona-1)
 * [Persona 2 (Christina)](https://github.com/SCCapstone/CSCE490-Untitled/wiki/Persona-2)
