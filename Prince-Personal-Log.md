@@ -1,3 +1,6 @@
+### Week of 10/03/2021
+* Completed Research & Requirements milestone.
+
 ### Week of 9/26/2021
 * Helped define requirements and PoC issues
 * Continued work on research milestone (link below)
