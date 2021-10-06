@@ -1,3 +1,7 @@
+### Week of 9/26/2021
+* Helped define requirements and PoC issues
+* Continued work on research milestone (link below)
+
 ### Week of 9/19/2021
 * Defined & Drew Network Screens (Network & Post View)
 * Set up Design wiki pages 
