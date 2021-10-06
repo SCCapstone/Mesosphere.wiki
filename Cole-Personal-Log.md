@@ -12,3 +12,4 @@ Worked on learning React Native and the accompanying libraries needed for our ap
 
 ## 10/06/2021
 Made wonderful progress on practicing with React JS's data flow and how to best use hooks for state updates without needing to create full components. Hashed out more requirements with the team and held an extra meeting time to stay up to date!
+[Research Milestone](https://github.com/SCCapstone/research-milestone-colelewis)
