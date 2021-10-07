@@ -1,9 +1,9 @@
 # Requirements
 
 
+
 # Proof-of-Concept (PoC)
 
-List of PoCs:
 1. A central accessible database must be available on firebase (aka CAB)
       > 1.1 CAB must store MiDs and post IDs, as well as username and passphrase
 2. User must be able to create an account
