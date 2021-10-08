@@ -35,17 +35,17 @@
 Proof of Concepts issues are listed here (and numbered) for ease of access.
 
 [1.](https://github.com/SCCapstone/Mesosphere/issues/30) A central accessible database must be available on firebase (aka CAB).  
-      > 1.1 CAB must store MiDs and post IDs, as well as username and passphrase.  
+>1.1 CAB must store MiDs and post IDs, as well as username and passphrase.  
 [2.](https://github.com/SCCapstone/Mesosphere/issues/31) User must be able to create an account.  
-      > 2.1 Phone generates an ID, then pushes to CAB, tied to the account.  
-      > 2.2 User account info is stored locally, fetched via MiD.  
+>2.1 Phone generates an ID, then pushes to CAB, tied to the account.  
+>2.2 User account info is stored locally, fetched via MiD.  
 [3.](https://github.com/SCCapstone/Mesosphere/issues/32) User be able to log in via an username and a passphrase, checked by CAB.  
-      > 3.1 CAB returns an MiD if correct, and a local check assures that said MiD is present on the local device.  
-      > [3.2](https://github.com/SCCapstone/Mesosphere/issues/33) CAB also returns an array of posts IDs, which are also checked locally.  
+>3.1 CAB returns an MiD if correct, and a local check assures that said MiD is present on the local device.  
+>[3.2](https://github.com/SCCapstone/Mesosphere/issues/33) CAB also returns an array of posts IDs, which are also checked locally.  
 [4.](https://github.com/SCCapstone/Mesosphere/issues/34) Users must be able to specify a bio, visible on their [profile page publicly.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#user-screen)  
 [5.](https://github.com/SCCapstone/Mesosphere/issues/35) Users must be able to check [other user's account.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile) via MiD and the CAB  
 [6.](https://github.com/SCCapstone/Mesosphere/issues/36) Users must be able to add other users to their "network" from [the user screen.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#add-new-friend)  
-      > 6.1 User network are likely stored locally via an account-tied variable.  
+>6.1 User network are likely stored locally via an account-tied variable.  
 [7.](https://github.com/SCCapstone/Mesosphere/issues/37) Users must be able to see which [users are on their network.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-list)  
 [8.](https://github.com/SCCapstone/Mesosphere/issues/38) Users must be able to remove other [users from their network.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile)  
 [9.](https://github.com/SCCapstone/Mesosphere/issues/39) Users must be able to fill out text and submit a new [post to the network.](https://github.com/SCCapstone/Mesosphere/wiki/Post-Screens#post-to-network)  
