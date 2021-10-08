@@ -1,35 +1,35 @@
-# Requirements
-1. User must be able to log in.
->1.1 User must be able to log in with a username and passphrase.
->1.2 User accounts must be tied to a unique Mesosphere ™️ ID.
-2. Users must be able to modify [personal data.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#user-data)
->2.1 Users must be able to upload an image for a profile picture.
-3. Users must be able to [add other users to their network](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#add-new-friend) via mutual acceptance*
->3.1 Users must be able to view [other user's profiles.]((https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile))
->>3.1.1 Users are able to see other's status (online/offline)
->3.2 Users must be able to [view others' posts.](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens#network-screen---post-view)
->3.3 Users must be able to [direct message other users.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#direct-messaging)
->3.4 Users must be able to block or remove other users.
->3.5 Users must be able to [modify node visibility.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#node-settings)
->>3.5.1 Users must be able to choose if they can be added by mutual friends
-4. Users must be able to [post to the network.](https://github.com/SCCapstone/Mesosphere/wiki/Post-Screens#post-to-network)
->4.1 Users must be able to specify a text post
->4.2 Users must be able to add an image to a post
->4.3 Users must be able to choose which circles the post is visible to.
->4.4 Users must be able to remove posts from the network
->>4.4.1 Removing a post also removes all local data pertaining to the post
-5. Users must be able to [engage with posts.](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens#network-screen---expanded-post-view)
->5.1 Users must be able to comment on other posts.
->5.2 Users must be able to view and reply other comments on posts.
->5.3 Users must be able to react to posts (via likes or emojis)
-6. Users must be able to manage [their personal storage.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#user-data)
->6.1 All data users create must remain on their own local device*
->6.2 Users must be able to remove data on their device at any time.*
->>6.2.1 Deleting data pertaining to a post will also delete the post.
-7. Dataflow must be strictly Peer-to-Peer
->7.1 Likely through a firebase database
->7.2 Central node idea - issues IDs and connects nodes 
-8. User can navigate via a persistent bottom menu
+# Requirements  
+1. User must be able to log in.  
+>1.1 User must be able to log in with a username and passphrase.  
+>1.2 User accounts must be tied to a unique Mesosphere ™️ ID.  
+2. Users must be able to modify [personal data.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#user-data)  
+>2.1 Users must be able to upload an image for a profile picture.  
+3. Users must be able to [add other users to their network](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#add-new-friend) via mutual acceptance.  
+>3.1 Users must be able to view [other user's profiles.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile)  
+>>3.1.1 Users are able to see other's status (online/offline)  
+>3.2 Users must be able to [view others' posts.](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens#network-screen---post-view)  
+>3.3 Users must be able to [direct message other users.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#direct-messaging)  
+>3.4 Users must be able to block or remove other users.  
+>3.5 Users must be able to [modify node visibility.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#node-settings)  
+>>3.5.1 Users must be able to choose if they can be added by mutual friends.  
+4. Users must be able to [post to the network.](https://github.com/SCCapstone/Mesosphere/wiki/Post-Screens#post-to-network)  
+>4.1 Users must be able to specify a text post.  
+>4.2 Users must be able to add an image to a post.  
+>4.3 Users must be able to choose which circles the post is visible to.  
+>4.4 Users must be able to remove posts from the network.  
+>>4.4.1 Removing a post also removes all local data pertaining to the post.  
+5. Users must be able to [engage with posts.](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens#network-screen---expanded-post-view)  
+>5.1 Users must be able to comment on other posts.  
+>5.2 Users must be able to view and reply other comments on posts.  
+>5.3 Users must be able to react to posts (via likes or emojis).  
+6. Users must be able to manage [their personal storage.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#user-data)  
+>6.1 All data users create must remain on their own local device.  
+>6.2 Users must be able to remove data on their device at any time.  
+>>6.2.1 Deleting data pertaining to a post will also delete the post.  
+7. Dataflow must be strictly Peer-to-Peer.  
+>7.1 Likely through a firebase database.  
+>7.2 Central node idea - issues IDs and connects nodes.  
+8. User can navigate via a persistent bottom menu.  
 
 # Proof-of-Concept (PoC)
 Proof of Concepts issues are listed here (and numbered) for ease of access.
