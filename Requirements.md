@@ -43,22 +43,23 @@ Proof of Concepts issues are listed here (and numbered) for ease of access.
       > 3.1 CAB returns an MiD if correct, and a local check assures that said MiD is present on the local device.
       > 3.2 CAB also returns an array of posts IDs, which are also checked locally.
 4. Users must be able to specify a bio, visible on their [profile page publicly.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#user-screen)
-5. Users must be able to check [other user's account](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile) via MiD and the CAB
+5. Users must be able to check [other user's account.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile) via MiD and the CAB
 6. Users must be able to add other users to their "network" from [the user screen.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#add-new-friend)
       > 6.1 User network are likely stored locally via an account-tied variable.
 7. Users must be able to see which [users are on their network.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-list)
 8. Users must be able to remove other [users from their network.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile)
 9. Users must be able to fill out text and submit a new [post to the network.](https://github.com/SCCapstone/Mesosphere/wiki/Post-Screens#post-to-network)
-10. Users must be able to attach an image to a post via a pointer to the user's photo library.
-11. Users must be able to view posts made by others on [their network.](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens#network-screen---post-view)
-12. Users must be able to access [user pages](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile) through posts.
-13. Posts must have a "score" variable tied to them.
-14. Users must be able to increment or decrement the score by 1.
-15. Post data must be stored via a post data structure on each local machine.
-16. Posts are issued a unique post ID (issued by CAB).
-17. Posts are fetched via post ID to CAB, which fetches and forwards the post destination.
-18. Users are able to see which data is stored on [their own device.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#user-data)
-19. Users are able to remove data from their local storage.
-20. Removal of a post corresponds with the post being removed from the network.
-21. Post IDs are not recycled (nor are MiDs, FYI).  If an ID returns no data (e.g. post has been deleted locally,), the local device should handle the display.
-22. Post app to iOS ideally! via Expo
+>9.1 Users must be able to attach an image to a post via a pointer to the user's photo library.
+>9.2 Posts must have a "score" variable tied to them.
+>9.3 Post data must be stored via a post data structure on each local machine.
+>9.4 Posts are issued a unique post ID (issued by CAB).
+10. Users must be able to view posts made by others on [their network.](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens#network-screen---post-view)
+>10.1 Users must be able to increment or decrement the score by 1.
+>10.2 Posts are fetched via post ID to CAB, which fetches and forwards the post destination.
+>10.3 Users must be able to access [user pages](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile) through posts.
+11. Users are able to see which data is stored on [their own device.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#user-data)
+12. Users are able to remove data from their local storage.
+>12.1 Removal of a post corresponds with the post being removed from the network.
+13. Post IDs are not recycled (nor are MiDs, FYI).  If an ID returns no data (e.g. post has been deleted locally,), the local device should handle the display.
+14. P2P Data Flow.
+15. Post app to iOS ideally! via Expo.
