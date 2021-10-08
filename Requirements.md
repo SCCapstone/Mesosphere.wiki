@@ -59,8 +59,9 @@ Proof of Concepts issues are listed here (and numbered) for ease of access.
 
 [3.](https://github.com/SCCapstone/Mesosphere/issues/32) User be able to log in via an username and a passphrase, checked by CAB.  
 
->3.1 CAB returns an MiD if correct, and a local check assures that said MiD is present on the local device.  
->[3.2](https://github.com/SCCapstone/Mesosphere/issues/33) CAB also returns an array of posts IDs, which are also checked locally.  
+>[3.1](https://github.com/SCCapstone/Mesosphere/issues/33) CAB also returns an array of posts IDs, which are also checked locally.  
+>3.2 CAB returns an MiD if correct, and a local check assures that said MiD is present on the local device.  
+
 
 [4.](https://github.com/SCCapstone/Mesosphere/issues/34) Users must be able to specify a bio, visible on their [profile page publicly.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#user-screen)  
 [5.](https://github.com/SCCapstone/Mesosphere/issues/35) Users must be able to check [other user's account.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile) via MiD and the CAB  
