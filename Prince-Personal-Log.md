@@ -1,5 +1,6 @@
 ### Week of 10/03/2021
 * Completed Research & Requirements milestone.
+* Migrated research repo to https://github.com/SCCapstone/research-milestone-KTPrince
 
 ### Week of 9/26/2021
 * Helped define requirements and PoC issues
@@ -13,7 +14,7 @@
 * Helped define screens at team meeting (kevin screen dream machine)
 
 ### Week of 9/05/2021
-* Started personal research repo: https://github.com/KTPrince/m3-KTPrince
+* Started personal research repo: ~~https://github.com/KTPrince/m3-KTPrince~~
 * Experimented with React-Native and Expo CLI.  Finished Expo CLI basic tutorial for web app functionality.
 * Contributed minorly to user stories (3) and features to cover.
 
