@@ -10,4 +10,10 @@ Me personally, I was tasked with creating one persona and coming up with a perso
 We worked on delegating the screen designs and agreed to check-in on one another's progress throughout the week since we have more time to accomplish the Design Milestone. 
 
 # 9/20-9/26
-This week, we have worked on our screen designs -- mine being the User Storage and Posting -- and met this week to discuss any changes needed to be made to the different screens and make sure they were concise, aesthetically pleasing and correct! We also confirmed our color palette for Mesophere!
+We finalized design plans for our different screens and finished up the Design Milestone! I completed the post to network screen (user messaging related) and the user storage screen. I was very excited about the software one of our teammates found and shared with the group. It was a lot of fun to work with!
+
+# 9/27-10/3
+This week I was not able to check in as much as I usually do with my group due to midterms and being overloaded by work. I apologized to my teammates and they convened without me and updated me with the content discussed at the usual team meeting time!
+
+# 10/4-10/10
+We met at our usual time and discussed a few research milestone details before dispersing!
