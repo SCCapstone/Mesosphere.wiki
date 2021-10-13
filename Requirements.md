@@ -12,6 +12,7 @@
 
 >3.1 Users must be able to view [other user's profiles.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile)  
 >>3.1.1 Users are able to see others' status (online/offline).   
+
 >3.2 Users must be able to [view others' posts.](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens#network-screen---post-view)  
 >3.3 Users must be able to [direct message other users.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#direct-messaging)  
 >3.4 Users must be able to block or remove other users.  
