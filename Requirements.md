@@ -20,16 +20,17 @@
 
 4. Users must be able to [post to the network.](https://github.com/SCCapstone/Mesosphere/wiki/Post-Screens#post-to-network)  
 
->4.1 Users must be able to specify a text post.  
+>4.1 Users must be able to specify a text post in plaintext.  
 >4.2 Users must be able to add an image to a post.  
 >4.3 Users must be able to choose which circles the post is visible to.  
 >4.4 Users must be able to remove posts from the network.  
 >>4.4.1 Removing a post also removes all local data pertaining to the post.  
+>4.5 Posts should trigger a Notifications on the network's connected devices.
 
 5. Users must be able to [engage with posts.](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens#network-screen---expanded-post-view)  
 
 >5.1 Users must be able to comment on other posts.  
->5.2 Users must be able to view and reply other comments on posts.  
+>5.2 Users must be able to view and reply to other comments on posts.  
 >5.3 Users must be able to react to posts (via likes or emojis).  
 
 6. Users must be able to manage [their personal storage.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#user-data)  
