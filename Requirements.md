@@ -37,39 +37,39 @@
 # Proof-of-Concept (PoC)
 Proof of Concepts issues are listed here (and numbered) for ease of access.
 
-1. [1.](https://github.com/SCCapstone/Mesosphere/issues/30) Firebase DB.
+1. [#30](https://github.com/SCCapstone/Mesosphere/issues/30) Firebase DB.
     1. Firebase database exists, holding at least four columns of data.  
     1. Each account (MiD) should have an associated array of Post IDs (Posts from that user) and MiDs (users in that user's network).  
     1. Database can be written to and read from by the client applications.  
 
-2. [2.](https://github.com/SCCapstone/Mesosphere/issues/31) Login Features  
+2. [#31](https://github.com/SCCapstone/Mesosphere/issues/31) Login Features  
     1. User lands on a login screen. If username/password combo is recognized (checked by firebase), move to the account page.  
     1. If not recognized, create a new account, specifying name, username, password, and bio.  
     1. Upon creation, the phone interfaces with firebase to generate a unique ID and associate it with the account.  
     1. User account info, save username, password, MiD, and Post ID array, is stored locally.   
 
-3. [3.](https://github.com/SCCapstone/Mesosphere/issues/32) Manage Friends.  
+3. [#32](https://github.com/SCCapstone/Mesosphere/issues/32) Manage Friends.  
     1. Users are able to view other's accounts through MesosphereID matching.  
     1. Users are able to add friends to their network through the account page.  
     1. Network data is stored locally and associated with the user account.  
     1. Users can view a list of their friends on a separate page.  
     1. Users can remove friends from their network from the account screen.  
 
-4. [4.](https://github.com/SCCapstone/Mesosphere/issues/33) Post to Network.  
+4. [#33](https://github.com/SCCapstone/Mesosphere/issues/33) Post to Network.  
     1.  Posts consist of plaintext and an optional image component.  
     1. Users must be able to attach an image to a post via a pointer to the user's photo library. (this may be out of PoC scope).  
     1. Posts generate a unique Post ID after checking with firebase.  
     1. Posts have an associated "score" variable for interactivity.  
     1. Post data is stored locally.  
 
-5. [5.](https://github.com/SCCapstone/Mesosphere/issues/34) View Posts.  
+5. [#34](https://github.com/SCCapstone/Mesosphere/issues/34) View Posts.  
     1. Posts are fetched via an ID and firebase.  
     1. Users must be able to increment or decrement post score by 1.  
 
-6. [6.](https://github.com/SCCapstone/Mesosphere/issues/35) Manage Local Data.  
+6. [#35](https://github.com/SCCapstone/Mesosphere/issues/35) Manage Local Data.  
     1. Users are able to view local storage from a button on their own profile.
     1. Users are able to remove data from their local device
     1. Removing a post or user corresponds to the post or user being removed from the network (or, the local device should handle getting a null return when fetching a known post or mesosphere id)
 
-7. [7.](https://github.com/SCCapstone/Mesosphere/issues/36) P2P Data Flow.  
-8. [8.](https://github.com/SCCapstone/Mesosphere/issues/9) Publish!
+7. [#36](https://github.com/SCCapstone/Mesosphere/issues/36) P2P Data Flow.  
+8. [#9](https://github.com/SCCapstone/Mesosphere/issues/9) Publish!
