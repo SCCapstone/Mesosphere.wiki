@@ -15,7 +15,7 @@ Our project will use NPM for package management and Expo as a general framework 
 ### Assigned Roles
 | Adam        |Carleigh     |Cole       | Divine | Kevin |
 | ----------- | ----------- |-----------|--------|-------|
-| Database management.      | TBA        |     Peer-to-peer data flow. Local data management.      |    Post traversal and visualization.    |    User login and authentication.|
+| Database management.      | Post creation and access.        |     Peer-to-peer data flow. Local data management.      |    Post traversal and rendering.    |    User login and authentication.|
 
 ***
 
