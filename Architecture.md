@@ -9,6 +9,9 @@ Our project will be using the following:
 * AsyncStorage
 
 Our project will use NPM for package management and Expo as a general framework for testing, visualization, and building.
+Firebase will host some essential user data and an array of post ids and will work as a "middle man" for P2P connections.
+firebase NPM package will be our interface between the javascript app and firebase DB.
+AsyncStorage will manage local storage.
 
 ***
 
