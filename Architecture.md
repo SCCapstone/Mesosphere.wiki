@@ -15,7 +15,7 @@ Our project will use NPM for package management and Expo as a general framework 
 ### Assigned Roles
 | Adam        |Carleigh     |Cole       | Divine | Kevin |
 | ----------- | ----------- |-----------|--------|-------|
-| Database management.      | Post creation and access.        |     Peer-to-peer data flow. Local data management.      |    Post traversal and rendering.    |    User login and authentication.|
+| Database management. [[1]](https://github.com/SCCapstone/Mesosphere/issues/30)     | Post creation and access. [[4]](https://github.com/SCCapstone/Mesosphere/issues/33) [[5]](https://github.com/SCCapstone/Mesosphere/issues/34)        |     Peer-to-peer data flow. [[7]](https://github.com/SCCapstone/Mesosphere/issues/36) Local data management. [[6]](https://github.com/SCCapstone/Mesosphere/issues/35)   | Social functionality. [[3]](https://github.com/SCCapstone/Mesosphere/issues/32)|    User login and authentication. [[2]](https://github.com/SCCapstone/Mesosphere/issues/31)|
 
 ***
 
