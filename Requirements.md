@@ -37,33 +37,39 @@
 # Proof-of-Concept (PoC)
 Proof of Concepts issues are listed here (and numbered) for ease of access.
 
-1. [1.](https://github.com/SCCapstone/Mesosphere/issues/30) A central accessible database must be available on firebase (aka CAB).  
-    1. CAB must store MiDs and post IDs, as well as username and passphrase.  
-2. [2.](https://github.com/SCCapstone/Mesosphere/issues/31) User must be able to create an account.  
-    1. Phone generates an ID, then pushes to CAB, tied to the account.  
-    1. User account info is stored locally, fetched via MiD.  
-3. [3.](https://github.com/SCCapstone/Mesosphere/issues/32) User be able to log in via an username and a passphrase, checked by CAB.  
-    1. [3.1](https://github.com/SCCapstone/Mesosphere/issues/33) CAB also returns an array of posts IDs, which are also checked locally.  
-    1. CAB returns an MiD if correct, and a local check assures that said MiD is present on the local device.  
-4. Users must be able to specify a bio, visible on their [profile page publicly.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#user-screen) [4](https://github.com/SCCapstone/Mesosphere/issues/34)
-5. [5.](https://github.com/SCCapstone/Mesosphere/issues/35) Users must be able to check [other user's account.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile) via MiD and the CAB  
-6. [6.](https://github.com/SCCapstone/Mesosphere/issues/36) Users must be able to add other users to their "network" from [the user screen.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#add-new-friend)  
-    1. User network are likely stored locally via an account-tied variable.  
-7. [7.](https://github.com/SCCapstone/Mesosphere/issues/37) Users must be able to see which [users are on their network.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-list)  
-8. [8.](https://github.com/SCCapstone/Mesosphere/issues/38) Users must be able to remove other [users from their network.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile)  
-9. [9.](https://github.com/SCCapstone/Mesosphere/issues/39) Users must be able to fill out text and submit a new [post to the network.](https://github.com/SCCapstone/Mesosphere/wiki/Post-Screens#post-to-network)
-    1. Users must be able to attach an image to a post via a pointer to the user's photo library.  
-    1. Posts must have a "score" variable tied to them.  
-    1. Post data must be stored via a post data structure on each local machine.  
-    1. Posts are issued a unique post ID (issued by CAB).  
-10. [10.](https://github.com/SCCapstone/Mesosphere/issues/40) Users must be able to view posts made by others on [their network.](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens#network-screen---post-view)  
-11. [11.](https://github.com/SCCapstone/Mesosphere/issues/41) Users must be able to expand post views for engagement.  
-    1. Users must be able to increment or decrement the score by 1.  
-    1. Posts are fetched via post ID to CAB, which fetches and forwards the post destination.  
-    1. Users must be able to access [user pages](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#friends-profile) through posts.  
-12. [12.](https://github.com/SCCapstone/Mesosphere/issues/42) Users are able to see which data is stored on [their own device.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#user-data)  
-13. [13.](https://github.com/SCCapstone/Mesosphere/issues/43) Users are able to remove data from their local storage.  
-    1. Removal of a post corresponds with the post being removed from the network.  
-14. [14.](https://github.com/SCCapstone/Mesosphere/issues/44) Post IDs are not recycled (nor are MiDs, FYI).  If an ID returns no data (e.g. post has been deleted locally,), the local device should handle the display.  
-15. [15.](https://github.com/SCCapstone/Mesosphere/issues/45) P2P Data Flow.  
-16. [16.](https://github.com/SCCapstone/Mesosphere/issues/9) Post app to iOS ideally! via Expo.  
+1. [1.](https://github.com/SCCapstone/Mesosphere/issues/30) Firebase DB.
+    1. Firebase database exists, holding at least four columns of data.  
+    1. Each account (MiD) should have an associated array of Post IDs (Posts from that user) and MiDs (users in that user's network).  
+    1. Database can be written to and read from by the client applications.  
+
+2. [2.](https://github.com/SCCapstone/Mesosphere/issues/31) Login Features  
+    1. User lands on a login screen. If username/password combo is recognized (checked by firebase), move to the account page.  
+    1. If not recognized, create a new account, specifying name, username, password, and bio.  
+    1. Upon creation, the phone interfaces with firebase to generate a unique ID and associate it with the account.  
+    1. User account info, save username, password, MiD, and Post ID array, is stored locally.   
+
+3. [3.](https://github.com/SCCapstone/Mesosphere/issues/32) Manage Friends.  
+    1. Users are able to view other's accounts through MesosphereID matching.  
+    1. Users are able to add friends to their network through the account page.  
+    1. Network data is stored locally and associated with the user account.  
+    1. Users can view a list of their friends on a separate page.  
+    1. Users can remove friends from their network from the account screen.  
+
+4. [4.](https://github.com/SCCapstone/Mesosphere/issues/33) Post to Network.  
+    1.  Posts consist of plaintext and an optional image component.  
+    1. Users must be able to attach an image to a post via a pointer to the user's photo library. (this may be out of PoC scope).  
+    1. Posts generate a unique Post ID after checking with firebase.  
+    1. Posts have an associated "score" variable for interactivity.  
+    1. Post data is stored locally.  
+
+5. [5.](https://github.com/SCCapstone/Mesosphere/issues/34) View Posts.  
+    1. Posts are fetched via an ID and firebase.  
+    1. Users must be able to increment or decrement post score by 1.  
+
+6. [6.](https://github.com/SCCapstone/Mesosphere/issues/35) Manage Local Data.  
+    1. Users are able to view local storage from a button on their own profile.
+    1. Users are able to remove data from their local device
+    1. Removing a post or user corresponds to the post or user being removed from the network (or, the local device should handle getting a null return when fetching a known post or mesosphere id)
+
+7. [7.](https://github.com/SCCapstone/Mesosphere/issues/36) P2P Data Flow.  
+8. [8.](https://github.com/SCCapstone/Mesosphere/issues/9) Publish!
