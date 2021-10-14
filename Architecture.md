@@ -19,6 +19,7 @@ Our project will use NPM for package management and Expo as a general framework 
 
 ***
 
+### Release
 Expo allows our ReactJS codebase to be built as .apk and .ipa files for use on Android and iOS platforms respectively. The main means of testing the application will be emulating Android and running the .apk file. 
 
 TBD, models.
