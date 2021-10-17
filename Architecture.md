@@ -49,7 +49,18 @@ Common queries:
 
 The above query & subquery combo is a model for getting all posts of users in one's network (where '\<MiD\>,' represents said (source/root) user and a comma, to guarantee that it's an actual instance of the MiD and not a repetition in a different one.  This relies on a reciprocal network structure: If I'm in your network, you must be in mine.
 
+# Views
 The Views of your app: name, describe. Embed the images from your Design Milestone. Typically, one page in the app is composed of multiple View elements.
+## User Views
 
+## Network Views
+Of the three Network "screens" available, only post view will be available in the Proof-of-Concept demo.
+![image](https://user-images.githubusercontent.com/55566622/134437699-9ccb4509-fc91-4946-964a-f819e774f469.png)  
+This view consists of a scrollable list of individual, interactive elements (posts).  Posts will be loaded (ideally in chronological order) and displayed as they are fetched, likely up to a sensible limit (say, 20) to manage storage effectively.  Since this is a scrollable list, they will all be rendered at once.  
+Posts are likely rendered by an internal method for the post object, displaying the text content and an interactable scoring component.
+
+## Friend Views
+
+## Post Views
 
 
