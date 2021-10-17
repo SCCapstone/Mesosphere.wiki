@@ -47,7 +47,7 @@ Common queries:
 * Get Post array for a specific user's network
 > SELECT Posts FROM Users WHERE Username IN (SELECT Username FROM Users WHERE CONTAINS(Network, '\<MiD\>,')
 
-The above query & subquery combo is a model for getting all posts of users in one's network (where '<MiD>,' represents a user and a comma, to guarantee that it's an actual instance of the MiD and not a repetition in a different one.
+The above query & subquery combo is a model for getting all posts of users in one's network (where '\<MiD\>,' represents a user and a comma, to guarantee that it's an actual instance of the MiD and not a repetition in a different one.
 
 The Views of your app: name, describe. Embed the images from your Design Milestone. Typically, one page in the app is composed of multiple View elements.
 
