@@ -40,7 +40,7 @@ Subject to change, our database will likely be structured with a large table con
 At this time, this covers all the data we intend to store in the firebase DB, mostly relying on local storage for other data.  This is obviously an early concept, and subject to change.  For common queries, I'm going to use SQL because that's what I'm familiar with, but firebase has its own API, so the below code won't probably appear in our source. It's just for demonstration.
 
 Common queries:
-* Get hashed passphrase for username
+* Compare hashed passphrase for username
 > SELECT Username FROM Users WHERE Passphrase LIKE \<HashedPassphrase\>
 * Get MiD of specified user
 > SELECT MiD FROM Users WHERE Username LIKE \<Username\>
