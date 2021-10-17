@@ -30,13 +30,24 @@ The main means of testing the application will be emulating Android and running 
 
 TBD, models.
 
-Our app will maintain state in memory as all data storage is done on-device.
+Our app will maintain the state in memory as all data storage is done on-device.
 
-TBD, Database schema, use MD tables.
+Subject to change, our database will likely be structured with a large table consisting of five columns:
+| Username    |Passphrase   |MiD        | Network | Posts |
+| ----------- | ----------- |-----------|---------|-------|
+| A public alias for the users to log in with.  Not unique. | A passphrase, stored in a hashed format for security.  Checked with the username. | A unique integer value for each account, this field acts as our primary key. | An array of other MiDs that serves as this user's network. | An array of Post IDs (also unique) that serves as this user's post history. |
+
+At this time, this covers all the data we intend to store in the firebase DB, mostly relying on local storage for other data.  This is obviously an early concept, and subject to change.  For common queries, I'm going to use SQL because that's what I'm familiar with, but firebase has its own API, so the below code won't probably appear in our source. It's just for demonstration.
 
 Common queries:
-* query
-* another query
+* Get hashed passphrase for username
+> SELECT Username FROM Users WHERE Passphrase LIKE <HashedPassphrase>
+* Get MiD of specified user
+> SELECT MiD FROM Users WHERE Username LIKE <Username>
+* Get Post array of the specified user
+> SELECT Posts FROM Users WHERE Username IN (SELECT Username FROM Users WHERE CONTAINS(Network, '<MiD>,')
+
+The above query & subquery combo is a model for getting all posts of users in one's network (where '<MiD>,' represents a user and a comma, to guarantee that it's an actual instance of the MiD and not a repetition in a different one.
 
 The Views of your app: name, describe. Embed the images from your Design Milestone. Typically, one page in the app is composed of multiple View elements.
 
