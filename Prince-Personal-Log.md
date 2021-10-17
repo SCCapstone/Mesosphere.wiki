@@ -1,3 +1,6 @@
+### Week of 10/10/2021
+* Met with the team to fix PoC issues and work on Architecture milestones.
+
 ### Week of 10/03/2021
 * Completed Research & Requirements milestone.
 * Migrated research repo to https://github.com/SCCapstone/research-milestone-KTPrince
