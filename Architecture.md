@@ -47,7 +47,7 @@ Common queries:
 * Get Post array for a specific user's network
 > SELECT Posts FROM Users WHERE MiD IN (SELECT MiD FROM Users WHERE CONTAINS(Network, '\<MiD\>,');
 
-The above query & subquery combo is a model for getting all posts of users in one's network (where '\<MiD\>,' represents said (source/root) user and a comma, to guarantee that it's an actual instance of the MiD and not a repetition in a different one.
+The above query & subquery combo is a model for getting all posts of users in one's network (where '\<MiD\>,' represents said (source/root) user and a comma, to guarantee that it's an actual instance of the MiD and not a repetition in a different one.  This relies on a reciprocal network structure: If I'm in your network, you must be in mine.
 
 The Views of your app: name, describe. Embed the images from your Design Milestone. Typically, one page in the app is composed of multiple View elements.
 
