@@ -57,7 +57,7 @@ The Views of your app: name, describe. Embed the images from your Design Milesto
 Of the three Network "screens" available, only post view will be available in the Proof-of-Concept demo.
 ![image](https://user-images.githubusercontent.com/55566622/134437699-9ccb4509-fc91-4946-964a-f819e774f469.png)  
 This view consists of a scrollable list of individual, interactive elements (posts).  Posts will be loaded (ideally in chronological order) and displayed as they are fetched, likely up to a sensible limit (say, 20) to manage storage effectively.  Since this is a scrollable list, they will all be rendered at once.  
-Posts are likely rendered by an internal method for the post object, displaying the text content and an interactable scoring component.  
+Posts are likely rendered by an internal method for the post object, displaying the text content and an interactable scoring component (toRender()).  
 Searching may be cut for Proof-of-Concept demo, but would function as a text field made by the renderPosts() method (via ScreenGenerator), and would index the usernames that are in the current list of rendered-posts, and then, upon submissions, likely call a private method (say, getPosts(S searchedUsername)) to limit results to only matching usernames.  
 Similarly, the bottom bar should be a common element, either guaranteed by the ScreenGenerator or the Main App.js itself.  This is likely only a bit of style and navigation buttons.
 
