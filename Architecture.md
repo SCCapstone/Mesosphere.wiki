@@ -41,11 +41,11 @@ At this time, this covers all the data we intend to store in the firebase DB, mo
 
 Common queries:
 * Compare hashed passphrase for username
-> SELECT Username FROM Users WHERE Passphrase LIKE \<HashedPassphrase\>
+> SELECT Username FROM Users WHERE Passphrase LIKE \<HashedPassphrase\>;
 * Get MiD of specified user
-> SELECT MiD FROM Users WHERE Username LIKE \<Username\>
+> SELECT MiD FROM Users WHERE Username LIKE \<Username\>;
 * Get Post array for a specific user's network
-> SELECT Posts FROM Users WHERE Username IN (SELECT Username FROM Users WHERE CONTAINS(Network, '\<MiD\>,')
+> SELECT Posts FROM Users WHERE Username IN (SELECT Username FROM Users WHERE CONTAINS(Network, '\<MiD\>,');
 
 The above query & subquery combo is a model for getting all posts of users in one's network (where '\<MiD\>,' represents a user and a comma, to guarantee that it's an actual instance of the MiD and not a repetition in a different one.
 
