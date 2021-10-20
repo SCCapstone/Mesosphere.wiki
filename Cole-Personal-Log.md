@@ -13,3 +13,6 @@ Worked on learning React Native and the accompanying libraries needed for our ap
 ## 10/06/2021
 Made wonderful progress on practicing with React JS's data flow and how to best use hooks for state updates without needing to create full components. Hashed out more requirements with the team and held an extra meeting time to stay up to date!
 [Research Milestone](https://github.com/SCCapstone/research-milestone-colelewis)
+
+## 10/20/2021
+Whoops! Had an accidental lapse with updating the log, it has been an eventful two weeks in which we completed the Architecture milestone and have made such wonderful headway on outlining the functionality and design of our application! Tonight we meet to coordinate the initial codebase of our app and I will then go on to work on the Source Control milestone!
