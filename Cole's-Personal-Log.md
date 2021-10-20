@@ -15,4 +15,4 @@ Made wonderful progress on practicing with React JS's data flow and how to best 
 [Research Milestone](https://github.com/SCCapstone/research-milestone-colelewis)
 
 ## 10/20/2021
-Whoops! Had an accidental lapse with updating the log, it has been an eventful two weeks in which we completed the Architecture milestone and have made such wonderful headway on outlining the functionality and design of our application! Tonight we meet to coordinate the initial codebase of our app and I will then go on to work on the Source Control milestone!
+Whoops! Had an accidental lapse with updating the log, it has been an eventful two weeks in which we completed the Architecture milestone and have made such wonderful headway on outlining the functionality and design of our application! Tonight we meet to coordinate the initial codebase of our app and I will then go on to work on the Source Control milestone! Besides strictly assignment work, I've been researching/developing my skills in React and how best to manage application state with multiple elements.
