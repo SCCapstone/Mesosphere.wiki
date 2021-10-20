@@ -17,3 +17,8 @@ This week I was not able to check in as much as I usually do with my group due t
 
 # 10/4-10/10
 We met at our usual time and discussed a few research milestone details before dispersing!
+
+# 10/11-10/17
+This week, we met at our usual Wednesday time and discussed first the bugs outlined by Dr. Vidal and simplified our PoCs down into sections. After we created sections, we delegated out these PoC assignments and now have individual things to work on regarding the app and what we need to contribute/create. We also discussed the next milestone and then reconvened via Discord to finalize the design before submitting it!
+
+# 10/18-10/24
