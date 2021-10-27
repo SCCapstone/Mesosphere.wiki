@@ -16,3 +16,6 @@ Made wonderful progress on practicing with React JS's data flow and how to best 
 
 ## 10/20/2021
 Whoops! Had an accidental lapse with updating the log, it has been an eventful two weeks in which we completed the Architecture milestone and have made such wonderful headway on outlining the functionality and design of our application! Tonight we meet to coordinate the initial codebase of our app and I will then go on to work on the Source Control milestone! Besides strictly assignment work, I've been researching/developing my skills in React and how best to manage application state with multiple elements.
+
+## 10/27/2021
+The past week I have been hard at work prototyping how we will store data used in our application, mostly generating unique keys and ensuring each post can be uniquely identified with no key recycling, as well as configuring persistent storage on disk. This is all in preparation for the PoC milestone in December. Otherwise, I have been considering the implications of our program and how permissive it is, alongside how difficult (if not impossible) it will be to moderate and what that could entail.
