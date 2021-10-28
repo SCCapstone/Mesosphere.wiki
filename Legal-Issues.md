@@ -17,6 +17,7 @@ This has set a precedent that's been cited in many high-profile cases, namely Na
   
 In the Napster case, it was cited that:  
 > that Napster has actual knowledge that specific infringing material is available using its system, that it could block access to the system by suppliers of the infringing material, and that it failed to remove the material.  
+  
 This would not be the case for us in any way.  
   
 In the case of Grokster, it was cited that:  
