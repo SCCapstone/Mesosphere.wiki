@@ -4,7 +4,7 @@
 We _shouldn't_ be.  The only third-party software we intend to use is Firebase as our database host (for now...) and their license agreement (available [here](https://firebase.google.com/terms/data-processing-terms#1.-introduction)) shouldn't pose any issues for us.  We acknowledge that data **hosted** on firebase is subject to international law, but thankfully we won't be hosting much - only passphrases, usernames, and IDs, so we shouldn't have any issues there.  It's all string fields.  
   
 ### Are there any intellectual property constraints placed by your client?  
-Shouldn't be.  We aren't using any exterior information except for any **libraries** we end up using, which typically don't have any constraints - I'll log them here as they pack up.  
+Shouldn't be.  We aren't using any exterior information except for any **libraries** we end up using, which typically don't have any constraints - I'll log them here as they pile up.  
   
 ### Can your users use your app to break the law? post copyright works on your web app? steal information? etc.  
 **Yes.**  This is the real meat and bones of this section, I imagine.  Steal information, no - info is stored on local devices, and nothing personal should be inherent to the software (if you choose to put personal info into your bio, that's your responsibility) - but if we commit to a no-moderation system, we implicitly commit to allowing copyrighted material to make its way onto our app.  Luckily, this has a lot of legal precedents.  
