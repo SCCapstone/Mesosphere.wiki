@@ -16,9 +16,9 @@ This case set precedent about the existence of copyrighted material on openly av
 This has set a precedent that's been cited in many high-profile cases, namely Napster (A&M Records, Inc. v. Napster, Inc.) and Grokster (MGM Studios, Inc. v. Grokster, Ltd.).  It should be noted - in both these cases, the defendant (Napster and Grokster, respectively) were shut down.  However, they were strictly file-sharing websites with the **only use case** being the distribution of files online.  We intend to only distribute social posts and videos; any media sharing is unintended and unwelcome.  
   
 In the Napster case, it was cited that:  
-> that Napster has actual knowledge that specific infringing material is available using its system, that it could block access to the system by suppliers of the infringing material, and that it failed to remove the material.  
+> We agree that if a computer system operator learns of specific infringing material available on his system and fails to purge such material from the system, the operator knows of and contributes to direct infringement. ... Conversely, absent any specific information which identifies infringing activity, a computer system operator cannot be liable for contributory infringement merely because the structure of the system allows for the exchange of copyrighted material... Napster has actual knowledge that specific infringing material is available using its system, that it could block access to the system by suppliers of the infringing material, and that it failed to remove the material.  
   
-This would not be the case for us in any way.  
+This would not be the case for us in any way.  We would not be made aware of copyrighted material on our platform, and if we were, steps could be taken (ip-based restrictions) to remove the content and that user.
   
 In the case of Grokster, it was cited that:  
 > in the absence of other evidence of [intent to promote copyright infringement], a court would be unable to find contributory infringement liability merely based on a failure to take affirmative steps to prevent infringement, if the device otherwise was capable of substantial non-infringing uses. 
