@@ -1,14 +1,17 @@
+### Week of 10/24/2021  
+* Make Legal Issues Wiki Page for Ethical, Legal, and Security Issues Milestone.
+  
 ### Week of 10/17/2021
 * Met to do source control milestone as a group
 * Started minor prototyping of PoC
-
+  
 ### Week of 10/10/2021
 * Met with the team to fix PoC issues and work on Architecture milestones.
-
+  
 ### Week of 10/03/2021
 * Completed Research & Requirements milestone.
 * Migrated research repo to https://github.com/SCCapstone/research-milestone-KTPrince
-
+  
 ### Week of 9/26/2021
 * Helped define requirements and PoC issues
 * Continued work on research milestone (link below)
