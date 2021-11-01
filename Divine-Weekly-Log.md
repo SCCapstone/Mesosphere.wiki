@@ -6,3 +6,13 @@ Met with team to brainstorm personas and user stories. Contributed 1 persona and
 Met with team to brainstorm and plan ahead for Design Milestone and also technologies that we plan to use.
 ### 9/26/2021
 Met with team to solidify Design. Contributed 3 screens towards the Friends tab (Friends List, Friend profile view, and Direct Messaging).
+### 10/3/2021
+Met with team to go over start of Research Milestone. Divided work for the list of Proof of Concepts and Requirements. 
+### 10/10/2021
+Fall Break! Did minimal work, was unreachable through discord. Caught up next week meeting wise. Turned in an interactive friend's list using Expo's React-native as my Research Milestone. Researched heavily on React-Redux store.
+### 10/17/2021
+Attended in-person meeting, instead of online, in the library. Worked on decreasing amount of PoCs and talked about the architecture behind certain screens.
+### 10/24/2021
+Met in-person with team during our usual meeting time. Went over the current approaching deadline: Source Control. We were able to get everyone used to Git's Source Control commands through the command line, creating alternate branches, editing through an IDE, creating a pull request, and revising a merge conflict. The milestone was completed during the meeting. We entertained the idea of doing daily stand ups when proof of concepts started.
+### 10/31/2021
+Missed our meeting due to job, but kept up with updates through Discord. Was assigned Security Milestone and added to the wiki.
