@@ -19,3 +19,6 @@ Whoops! Had an accidental lapse with updating the log, it has been an eventful t
 
 ## 10/27/2021
 The past week I have been hard at work prototyping how we will store data used in our application, mostly generating unique keys and ensuring each post can be uniquely identified with no key recycling, as well as configuring persistent storage on disk. This is all in preparation for the PoC milestone in December. Otherwise, I have been considering the implications of our program and how permissive it is, alongside how difficult (if not impossible) it will be to moderate and what that could entail.
+
+## 11/03/2021
+I have been prototyping data flow and how to use Firebase/Express as signaling servers to coordinate connections! So far, WebRTC has been very conducive towards this end.
