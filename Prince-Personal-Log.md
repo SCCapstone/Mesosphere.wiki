@@ -1,5 +1,8 @@
+### Week of 10/31/2021  
+* Started work on the repo! Currently developing the [login branch](https://github.com/SCCapstone/Mesosphere/tree/login).
+
 ### Week of 10/24/2021  
-* Make Legal Issues Wiki Page for Ethical, Legal, and Security Issues Milestone.
+* Made Legal Issues Wiki Page for Ethical, Legal, and Security Issues Milestone.
   
 ### Week of 10/17/2021
 * Met to do source control milestone as a group
