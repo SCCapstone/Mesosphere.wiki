@@ -22,3 +22,6 @@ The past week I have been hard at work prototyping how we will store data used i
 
 ## 11/03/2021
 I have been prototyping data flow and how to use Firebase/Express as signaling servers to coordinate connections! So far, WebRTC has been very conducive towards this end.
+
+## 11/10/2021
+Working more towards WebRTC simultaneous connections and maintaining peers, making data idly available for broadcast, etc. 
