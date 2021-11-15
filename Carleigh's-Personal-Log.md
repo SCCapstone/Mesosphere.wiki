@@ -27,4 +27,11 @@ This week concerned getting the Source Control Milestone completed. This was a m
 # 10/25-10/31
 This Wednesday we met, delegated the different issues for our upcoming milestone and started working. Cole and I decided to team up to tackle Ethical Issues, while Kevin tackled Legal Issues and Divine and Adam tackled Security Issues. Within the Ethical issues, we know that a lot of people will raise eyebrows at our non-centralized moderation of our app. But this feature is special in that it sets the app apart and allows for users to freely use the app to their means. However, ethically, this raises the problem of cyberbullying and related issues. Cyberbullying is a huge issue that has grown over the years into a bigger monster, however, through user-regulated moderation, we hope that our users will take the initiative to avoid these issues as well as reduce the issues by choosing who to connect with. We want our app to be a friendly platform for all users to take advantage of and avoid the usual fear of the different social issues we face today. 
 
+# 11/1-11/7
+We met briefly this week to discuss the PoCs and check-in on how everyone was doing. I spent some more time this week researching and playing around with different aspects of Expo/React to get more familiar with the syntax.
 
+# 11/8-11/14
+This week was really busy, we had planned to meet Wednesday to discuss updates but I had a test to study for and no new progress to commit to the group so we decided to meet Friday. In between meetings Cole and Kevin discussed more foundational information on how we will link our project. They also discussed how we can build our PoCs off of the foundation. 
+
+# 11/15-11/21
+This week, we plan to meet at our usual Wednesday meeting time and finally launch our 'Stand-Up' check-ins every morning. I plan to get my new branch committed and get my code working, functioning correctly and ready for group discussion when we meet. 
