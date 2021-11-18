@@ -25,3 +25,6 @@ I have been prototyping data flow and how to use Firebase/Express as signaling s
 
 ## 11/10/2021
 Working more towards WebRTC simultaneous connections and maintaining peers, making data idly available for broadcast, etc. 
+
+## 11/17/2021
+Further learning Firestore and its API/data access. Better figuring out how to factor network code. Met with team and got us back on track; minimal tears were shed.
