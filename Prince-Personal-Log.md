@@ -1,3 +1,9 @@
+### Week of 11/14/2021  
+
+
+### Week of 11/7/2021  
+* Continued to develop in login.  Most of those features should be done, so now trying to pitch in with general dataflow/helping other areas where I can.
+
 ### Week of 10/31/2021  
 * Started work on the repo! Currently developing the [login branch](https://github.com/SCCapstone/Mesosphere/tree/login).
 
