@@ -1,5 +1,5 @@
 ### Week of 11/14/2021  
-
+* Worked to help merge branches together after feature completion 
 
 ### Week of 11/7/2021  
 * Continued to develop in login.  Most of those features should be done, so now trying to pitch in with general dataflow/helping other areas where I can.
