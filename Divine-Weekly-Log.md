@@ -16,3 +16,9 @@ Attended in-person meeting, instead of online, in the library. Worked on decreas
 Met in-person with team during our usual meeting time. Went over the current approaching deadline: Source Control. We were able to get everyone used to Git's Source Control commands through the command line, creating alternate branches, editing through an IDE, creating a pull request, and revising a merge conflict. The milestone was completed during the meeting. We entertained the idea of doing daily stand ups when proof of concepts started.
 ### 10/31/2021
 Missed our meeting due to job, but kept up with updates through Discord. Was assigned Security Milestone and added to the wiki.
+### 11/7/2021
+Missed meeting, didn't work much on the app this week. 
+### 11/14/2021
+Missed meeting this week also. Kept up through discord. Looked over code done on other branches and looked into components for my screen.
+### 11/21/2021
+Only attended half of this weeks meeting. Started on the implementation of Friends screen. Created a friends branch. Added it to the pages in utilities and currently working on transitions, visuals, and functionality of a search bar/list.  
