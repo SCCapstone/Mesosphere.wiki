@@ -35,3 +35,5 @@ This week was really busy, we had planned to meet Wednesday to discuss updates b
 
 # 11/15-11/21
 This week, we plan to meet at our usual Wednesday meeting time and finally launch our 'Stand-Up' check-ins every morning. I plan to get my new branch committed and get my code working, functioning correctly and ready for group discussion when we meet. 
+
+Update -- I worked on my PoC parts -- post to network and view posts, and got it working 'in a rougher sense' but it has a long way to go. Looking forward to continuing to get the screen configured and ready for testing!
