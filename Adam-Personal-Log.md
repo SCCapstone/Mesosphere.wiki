@@ -19,9 +19,9 @@ Something concrete I have done directly has been communicate and regularly atten
 -Gazdecki
 
 # 11/24
-One year and eight months ago I hit my head. Recovery from the concussion's physical symptoms only took about seven or eight months. Being able to form sentences came sooner, skills like reading came later, and many memories of the months before and after the injury are likely gone forever. To this day, part of this injury still lingers. I'm depressed.
-Daily tasks like getting out of bed, desire to eat, and motivation to do enjoyable things... are a challenge. The most haunting part of my life now, is the past I do remember. I _know_ what it feels like to not be depressed. I remember what it was like to get out of bed and complete a routine day.
-This is why I struggle to fillout a weekly personal log. It's why I struggle to fill out a weekly timesheet at work. It's why I struggle to take my anti-depressants each day. It's why I struggle to attend the same classes I have everyday.
+One year and eight months ago I hit my head. Recovery from the concussion's physical symptoms only took about seven or eight months. Being able to form sentences came sooner, skills like reading came later, and many memories of the months before and after the injury are likely gone forever. To this day, part of this injury still lingers. I'm depressed.  
+Daily tasks like getting out of bed, desire to eat, and motivation to do enjoyable things... are a challenge. The most haunting part of my life now, is the past I do remember. I _know_ what it feels like to not be depressed. I remember what it was like to get out of bed and complete a routine day. 
+This is why I struggle to fillout a weekly personal log. It's why I struggle to fill out a weekly timesheet at work. It's why I struggle to take my anti-depressants each day. It's why I struggle to attend the same classes I have everyday. 
 I'm sorry
 
 On last Friday the 19th I spoke to a graduate student about working with different databasing tools he had used in the past. He showed me two of his past projects. One that used Firestore for basic user authentication and how Google has a pre-made library that is extremely useful for getting started. His second project used Google's Cloud Platform to coordinate and process requests between multiple other virtual machines. I didn't fully understand the scope or action of that project but I did get to see him use the Google Cloud Command Line Interface.
@@ -32,4 +32,5 @@ Monday the 22nd, me and my robotics partner had a breakthrough and were able to 
 
 Tuesday the 23rd, I made good progress on a coding project for csce350. I'm almosty halfway done and it's due back from break. It's only about two-hundred lines of C++ so far, but its structure has been quite challenging to me. Once that and the other final homework is complete I'll have completed that class.
 Soon, I will be able to dedicate full time each and everyday to improving this project. Very soon.
+
 -Gazdecki
