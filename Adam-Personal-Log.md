@@ -17,3 +17,19 @@ Many foundational things were done during the previous weeks. Rather than accide
 
 Something concrete I have done directly has been communicate and regularly attend meetings with my team.
 -Gazdecki
+
+# 11/24
+One year and eight months ago I hit my head. Recovery from the concussion's physical symptoms only took about seven or eight months. Being able to form sentences came sooner, skills like reading came later, and many memories of the months before and after the injury are likely gone forever. To this day, part of this injury still lingers. I'm depressed.
+Daily tasks like getting out of bed, desire to eat, and motivation to do enjoyable things... are a challenge. The most haunting part of my life now, is the past I do remember. I _know_ what it feels like to not be depressed. I remember what it was like to get out of bed and complete a routine day.
+This is why I struggle to fillout a weekly personal log. It's why I struggle to fill out a weekly timesheet at work. It's why I struggle to take my anti-depressants each day. It's why I struggle to attend the same classes I have everyday.
+I'm sorry
+
+On last Friday the 19th I spoke to a graduate student about working with different databasing tools he had used in the past. He showed me two of his past projects. One that used Firestore for basic user authentication and how Google has a pre-made library that is extremely useful for getting started. His second project used Google's Cloud Platform to coordinate and process requests between multiple other virtual machines. I didn't fully understand the scope or action of that project but I did get to see him use the Google Cloud Command Line Interface.
+
+This weekend, the 20th and 21st, I studied for my third vector calc exam on Monday morning. I feel like I did well, and with all three of my exams passing and trending upward in score, I had the anxiety of passing that class lifted off my shoulders at-last. With some more homework assignments due I'll finally have that load shed.
+
+Monday the 22nd, me and my robotics partner had a breakthrough and were able to finally able to make rapid progress on our final project. This means we can worry about it much less over Thanksgiving Break. It is due the Tuesday we return and my partener is gone all break, so hopefully I can finish it for both of us.
+
+Tuesday the 23rd, I made good progress on a coding project for csce350. I'm almosty halfway done and it's due back from break. It's only about two-hundred lines of C++ so far, but its structure has been quite challenging to me. Once that and the other final homework is complete I'll have completed that class.
+Soon, I will be able to dedicate full time each and everyday to improving this project. Very soon.
+-Gazdecki
