@@ -37,3 +37,6 @@ This week was really busy, we had planned to meet Wednesday to discuss updates b
 This week, we plan to meet at our usual Wednesday meeting time and finally launch our 'Stand-Up' check-ins every morning. I plan to get my new branch committed and get my code working, functioning correctly and ready for group discussion when we meet. 
 
 Update -- I worked on my PoC parts -- post to network and view posts, and got it working 'in a rougher sense' but it has a long way to go. Looking forward to continuing to get the screen configured and ready for testing!
+
+# 11/22-11/28
+So far, I've spent the past few days working continuously to get the post to network PoC up and running. So far, I've gotten the screen created (still needs bugs ironed out via android capabilities) and started implementing multiple functions such as textContent, mediaContent, postID and a few others. It is still a work in progress but I plan to keep working a few more hours today (10/24) before taking a break to be with family for Thanksgiving! Looking forward to getting my part fully functioning and ready to merge!
