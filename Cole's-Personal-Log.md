@@ -28,3 +28,6 @@ Working more towards WebRTC simultaneous connections and maintaining peers, maki
 
 ## 11/17/2021
 Further learning Firestore and its API/data access. Better figuring out how to factor network code. Met with team and got us back on track; minimal tears were shed.
+
+## 11/24/2021
+Database functionality done, hit some obstacles, but otherwise managed to get closer to our goal. PoC is on the close horizon.
