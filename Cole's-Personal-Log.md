@@ -31,3 +31,6 @@ Further learning Firestore and its API/data access. Better figuring out how to f
 
 ## 11/24/2021
 Database functionality done, hit some obstacles, but otherwise managed to get closer to our goal. PoC is on the close horizon.
+
+## 12/01/2021
+Nearing PoC completion and will be working on the demo imminently as the deadline approaches! I am very much looking forward to finishing up for the semester with the team and looking to the future as to how this can be made better. I have come away from this project most recently with a better understanding of the async/await paradigm in React and how use of components is not always avoidable!
