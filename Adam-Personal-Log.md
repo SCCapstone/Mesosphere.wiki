@@ -34,3 +34,8 @@ Tuesday the 23rd, I made good progress on a coding project for csce350. I'm almo
 Soon, I will be able to dedicate full time each and everyday to improving this project. Very soon.
 
 -Gazdecki
+
+## Spring Semester
+
+# 01/10 - 01/16, Week 1
+I got covid 19 finally. It sucks, it really sucks. I thought I would just be over it in two or three days and miss syllabus day. Instead it's been an entire week of school, I haven't been to any classes, I haven't done any assignments. All I do is cough day and night.
