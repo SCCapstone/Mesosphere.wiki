@@ -36,4 +36,4 @@ Database functionality done, hit some obstacles, but otherwise managed to get cl
 Nearing PoC completion and will be working on the demo imminently as the deadline approaches! I am very much looking forward to finishing up for the semester with the team and looking to the future as to how this can be made better. I have come away from this project most recently with a better understanding of the async/await paradigm in React and how use of components is not always avoidable!
 
 ## 1/14/2022
-Met with group to assemble beta tests and look over the semester at large!
+Met with group to assemble beta issues and going forward with testing features! 
