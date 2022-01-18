@@ -1,7 +1,7 @@
-### Week of 11/28/2021  
+### Week of 11/16/2021  
 * Tried to get the issues for the Beta Release into GitHub and properly formatted.
 
-### Week of 1/11/2022
+### Week of 1/9/2022
 * Met with the team to touch base and define our objectives for the beta release.
 * Put Milestones into the GitHub
 
