@@ -1,5 +1,9 @@
 ### Week of 11/28/2021  
-* Pulled all working code together from branches to get a working demo going!
+* Tried to get the issues for the Beta Release into GitHub and properly formatted.
+
+### Week of 1/11/2022
+* Met with the team to touch base and define our objectives for the beta release.
+* Put Milestones into the GitHub
 
 ### Week of 11/21/2021  
 * Thanksgiving break smh
