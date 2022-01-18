@@ -1,4 +1,4 @@
-### Week of 11/16/2021  
+### Week of 1/16/2022 
 * Tried to get the issues for the Beta Release into GitHub and properly formatted.
 
 ### Week of 1/9/2022
