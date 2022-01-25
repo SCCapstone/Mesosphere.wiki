@@ -21,4 +21,8 @@ Missed meeting, didn't work much on the app this week.
 ### 11/14/2021
 Missed meeting this week also. Kept up through discord. Looked over code done on other branches and looked into components for my screen.
 ### 11/21/2021
-Only attended half of this weeks meeting. Started on the implementation of Friends screen. Created a friends branch. Added it to the pages in utilities and currently working on transitions, visuals, and functionality of a search bar/list.  
+Only attended half of this weeks meeting. Started on the implementation of Friends screen. Created a friends branch. Added it to the pages in utilities and currently working on transitions, visuals, and functionality of a search bar/list.
+### 12/3/2021
+Usual meetings, discussing finishing issues to wrap up the end of the year and record demo. 
+### 1/22/2022
+Discussed new meeting times for the year and unit testing. Met on Friday on discord and talked about meeting more. 
