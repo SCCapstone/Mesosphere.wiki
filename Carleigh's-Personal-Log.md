@@ -48,5 +48,9 @@ This was the last week of work to get our 0.1 Release up and running -- it was a
 
 That aside, we met Monday -- and discussed structural issues and simple aesthetic pieces and I sat with Cole to refine my POC: create and view posts. It was very enlightening to see where posts could be expanded and used more efficiently. Additionally, we finished discussing the final things we needed to add and agreed to reconvene again Wednesday for one final discussion. On Wednesday, Cole and Kevin finished up structure, and the structure of our code was committed. Today (12/2) we all met and completed our demo video as well as a description of what is currently working.
 
+# 2022 -- CSCE 492 - Second Half of Capstone
 # 1/10-1/22
 At the start of the semester we caught up with one another, met to discuss the next milestone and hashed out the different issues and bugs we needed to fix and prioritize for this semester! This week, we met earlier today to briefly discuss more testing and look at Cole's example code of a test! I plan to work on a test as well and hopefully get some progress made by Sunday. As well as look into more compatible P2P libraries!
+
+# 1/23-1/29
+My Ubuntu crashed and burned earlier this week so a lot of time was spent getting it back onto my Windows machine so I could finally continue my work! Once it was back up, I continued working on a test for our posts piece of our app. Although only one working unit test is required for the milestone coming up, I still wanted to tinker, get familiar and work with creating my own tests of our post concept. this is still in progress. we're planning to meet tomorrow to fully step through and follow-up on our tests, finalize everything and get a nice, concise working plan of what we need to do and how we need to do it to get to our Beta Release! 
