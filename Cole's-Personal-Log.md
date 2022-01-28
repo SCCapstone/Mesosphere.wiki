@@ -40,3 +40,6 @@ Met with group to assemble beta issues and going forward with testing features!
 
 ## 1/21/2022
 Continued to research and implement unit testing and behavioral testing within the project as well as work with the team to assemble beta issues and how to design their implementations for beta release.
+
+## 1/28/2022
+Worked to implement unit tests and met with group to submit milestone and organize beta issue delegation.
