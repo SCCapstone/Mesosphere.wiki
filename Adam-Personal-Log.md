@@ -39,3 +39,15 @@ Soon, I will be able to dedicate full time each and everyday to improving this p
 
 # 01/10 - 01/16, Week 1
 I got covid 19 finally. It sucks, it really sucks. I thought I would just be over it in two or three days and miss syllabus day. Instead it's been an entire week of school, I haven't been to any classes, I haven't done any assignments. All I do is cough day and night.
+
+# 01/17 - 01/23, Week 2
+I have been catching up with all my classes and working through this project again. I have discovered I had a lot of ideas wrong in my head. Having my very first week of 416 classes showed me I had no idea how P2P even worked on paper. Now I know! Even though we're scratching the P2P data transfer, we are going to need to rework our data management and now I will actually know what's going on.
+
+I had a fun challenge that took most of my week. I nearly bricked my laptop. I accidently filled my storage up, like 0 bytes remaining filled up; it wouldn't boot. In recovery mode, just logining in as root has to write to an authentication file, so there was zero interactions. I resolved the issue with a live-usb.
+
+# 01/24 - 01/30, Week 3
+This week I joined the long meeting and spent a lot of time asking questions and working on getting caught up. I have reinstalled a lot of missing packages and spent a lot of time troubleshooting our Android Emulator. Fun Fact: HP laptops disable virtual machines, including the installation of packages, on the Bios level by default.
+
+Like I said with my group, I'm not very comfortable working with our project's code still, so my de-jure deligation is to work on improving the interface and fiddling with CSS, my de-facto deligation is to ask more questions and break more things in my repo.
+
+# 01/31 - 02/, Week 4
