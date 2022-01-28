@@ -1,3 +1,6 @@
+### Week of 1/23/2022 
+* Wrote Behavioral Tests & Readme.md instructions.
+
 ### Week of 1/16/2022 
 * Tried to get the issues for the Beta Release into GitHub and properly formatted.
 
