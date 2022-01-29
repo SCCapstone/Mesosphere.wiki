@@ -50,4 +50,6 @@ This week I joined the long meeting and spent a lot of time asking questions and
 
 Like I said with my group, I'm not very comfortable working with our project's code still, so my de-jure deligation is to work on improving the interface and fiddling with CSS, my de-facto deligation is to ask more questions and break more things in my repo.
 
+I have discovered some fatal interactions between packages on my system. Not a mess of dependancies, but a mess of permissions. To summarize much suffering, confusion, and learning... I have deleted and reinstalled almost all of my javascript tools. Again. To prevent this in the future, I have rebuilt part of my tool chain with a new starting point: [NVM](https://github.com/nvm-sh/nvm) to manage NPM, to manage Node.js, for use in React-Native, for etc.
+
 # 01/31 - 02/, Week 4
