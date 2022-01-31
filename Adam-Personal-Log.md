@@ -52,4 +52,6 @@ Like I said with my group, I'm not very comfortable working with our project's c
 
 I have discovered some fatal interactions between packages on my system. Not a mess of dependancies, but a mess of permissions. To summarize much suffering, confusion, and learning... I have deleted and reinstalled almost all of my javascript tools. Again. To prevent this in the future, I have rebuilt part of my tool chain with a new starting point: [NVM](https://github.com/nvm-sh/nvm) to manage NPM, to manage Node.js, for use in React-Native, for etc.
 
+At some point in the last process I have broken my installation of React-Native. I'll hit that if I'm procrastinating my other classes, or probably on Thursday.
+
 # 01/31 - 02/, Week 4
