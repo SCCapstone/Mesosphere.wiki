@@ -24,5 +24,10 @@ Missed meeting this week also. Kept up through discord. Looked over code done on
 Only attended half of this weeks meeting. Started on the implementation of Friends screen. Created a friends branch. Added it to the pages in utilities and currently working on transitions, visuals, and functionality of a search bar/list.
 ### 12/3/2021
 Usual meetings, discussing finishing issues to wrap up the end of the year and record demo. 
-### 1/22/2022
+### 1/23/2022
 Discussed new meeting times for the year and unit testing. Met on Friday on discord and talked about meeting more. 
+### 1/30/2022
+Attended in person meeting on friday and coded together. Made plans for delegating tasks among team. Assigned User Screen and Testing for #7 of deliverables
+### 2/6/2022
+Met in person on Friday, worked throughout the week to create new screens for User settings to have the ability to change display name, password, and bio. Working with Cole to update user profile's settings through firebase. 
+### 2/13/2022
