@@ -54,3 +54,6 @@ At the start of the semester we caught up with one another, met to discuss the n
 
 # 1/23-1/29
 My Ubuntu crashed and burned earlier this week so a lot of time was spent getting it back onto my Windows machine so I could finally continue my work! Once it was back up, I continued working on a test for our posts piece of our app. Although only one working unit test is required for the milestone coming up, I still wanted to tinker, get familiar and work with creating my own tests of our post concept. this is still in progress. we're planning to meet tomorrow to fully step through and follow-up on our tests, finalize everything and get a nice, concise working plan of what we need to do and how we need to do it to get to our Beta Release! 
+
+# 1/30-2/12
+Got my Ubuntu back and after that we met briefly to delegate Beta issues and I got started on my different parts! So far, I did have to remake a new branch with the up to date firebase attributes but that aside, reconstructing on the front end our posts screen is going very well! We are making great time and on track to have our Beta Release ready to go before the milestone due date!
