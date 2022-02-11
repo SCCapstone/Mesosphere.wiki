@@ -1,3 +1,9 @@
+### Week of 2/6/2022 
+* N/A
+
+### Week of 1/30/2022 
+* Fiddled with grabbing friends and sorting them in firebase (very little progress)
+
 ### Week of 1/23/2022 
 * Wrote Behavioral Tests & Readme.md instructions.
 
