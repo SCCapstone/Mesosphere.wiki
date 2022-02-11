@@ -45,4 +45,7 @@ Continued to research and implement unit testing and behavioral testing within t
 Worked to implement unit tests and met with group to submit milestone and organize beta issue delegation.
 
 ## 2/4/2022
-Nearly finished Firebase data flow within the app and will now move to assist with linking to the interface. 
+Nearly finished Firebase data flow within the app and will now move to assist with linking to the interface.
+
+## 2/11/2022
+Been assisting with interface and other connections between the front and back end. Watching it all come together! 
