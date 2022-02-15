@@ -54,4 +54,19 @@ I have discovered some fatal interactions between packages on my system. Not a m
 
 At some point in the last process I have broken my installation of React-Native. I'll hit that if I'm procrastinating my other classes, or probably on Thursday.
 
-# 01/31 - 02/, Week 4
+# 01/31 - 02/06, Week 4
+Got a bit behind on loggin' my progress. Meant to to do it that weekend after I finished working on it, but forgot. Let's see...
+
+Got React-Native to work again. How? NPM 17 is broken, a previously solved problem is that I would foolishly try and update to 17 or newer only to have React-Native break accidentally. NVM solves/prevents this dummy problem. I had to make sure that React-Native is using node 14, BUT not the newest version. Some commands would throw strange errors for a single package included in node 14? Why is my system always cursed with the weirdest errors that nobody else in my group gets? Anyway I found and force updated that single package. Everything works as I need it to.
+
+I spent some more time trying to get the behavioral tests in the emulator. I can get the emulator to work correctly, I can get React-Native to consistantly make APKs. I can get the emulator to run APKs, but I still get some strange error when trying to run the behavioral test itself.
+
+I swear, the moment I'm done with this project in this class, I'm done with this disto. I used Ubuntu for a couple months before perma-breaking my system from being clueless. I have used Linux Mint 19.2-19.3 for the last three years and the more I want to do with this system the more things don't work in unexpected ways. I need to backup, clean wipe, and start over. Maybe back to Windows, or maybe Debian Stable, IDK.
+
+# 02/07 - 02/13, Week 5
+Spent some time trying to get some Android IDE installed and worked. It didn't work out of the box, so I stopped wasting my time. On the recommendation of some of my team members, I tried VSCode. I didn't like it, so I didn't bother trying to configure it. I'm so done trying to install and fix software, I'm just going to write in Vim because that's how I do every other coding class I use.
+
+Oh man, in regards to the project work. Let me run out and back to finish what I did this week.
+
+# 02/14 - 02/20, Week 6
+Met up with the team and dsicussed how to start merging our different branches together and what features we specificly want to commit and build on main.
