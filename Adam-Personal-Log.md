@@ -69,4 +69,4 @@ Spent some time trying to get some Android IDE installed and worked. It didn't w
 Oh man, in regards to the project work. Let me run out and back to finish what I did this week.
 
 # 02/14 - 02/20, Week 6
-Met up with the team and dsicussed how to start merging our different branches together and what features we specificly want to commit and build on main.
+Met up with the team and discussed how to start merging our different branches together and what features we specificly want to commit and build on main.
