@@ -57,7 +57,7 @@ At some point in the last process I have broken my installation of React-Native.
 # 01/31 - 02/06, Week 4
 Got a bit behind on loggin' my progress. Meant to to do it that weekend after I finished working on it, but forgot. Let's see...
 
-Got React-Native to work again. How? NPM 17 is broken, a previously solved problem is that I would foolishly try and update to 17 or newer only to have React-Native break accidentally. NVM solves/prevents this dummy problem. I had to make sure that React-Native is using node 14, BUT not the newest version. Some commands would throw strange errors for a single package included in node 14? Why is my system always cursed with the weirdest errors that nobody else in my group gets? Anyway I found and force updated that single package. Everything works as I need it to.
+Got React-Native to work again. How? NPM 17 is broken, a previously solved problem is that I would foolishly try and update to 17 or newer only to have React-Native break accidentally. NVM solves/prevents this dummy problem. I had to make sure that React-Native is using node 14, BUT not the newest version. Some commands would throw strange errors for a single package included in node 14? Why is my system always cursed with the weirdest errors that nobody else in my group gets? Anyway I found and force updated that single package. Everything works as I need it to. With all packages stable, and no auto updating, I'm set for beta code.
 
 I spent some more time trying to get the behavioral tests in the emulator. I can get the emulator to work correctly, I can get React-Native to consistantly make APKs. I can get the emulator to run APKs, but I still get some strange error when trying to run the behavioral test itself.
 
@@ -66,7 +66,21 @@ I swear, the moment I'm done with this project in this class, I'm done with this
 # 02/07 - 02/13, Week 5
 Spent some time trying to get some Android IDE installed and worked. It didn't work out of the box, so I stopped wasting my time. On the recommendation of some of my team members, I tried VSCode. I didn't like it, so I didn't bother trying to configure it. I'm so done trying to install and fix software, I'm just going to write in Vim because that's how I do every other coding class I use.
 
-Oh man, in regards to the project work. Let me run out and back to finish what I did this week.
+Oh man, in regards to the project work. Let me run out and back to finish what I did this week...
+I pulled and made a real trackable branch in the project, chose 
 
 # 02/14 - 02/20, Week 6
-Met up with the team and discussed how to start merging our different branches together and what features we specificly want to commit and build on main.
+Met up with the team earlier in the week and discussed how to start merging our different branches together and what features we specificly want to commit and build on main. We also discussed aesthetic changes and how our refactor may end up radically upgrading the style. No promises yet, but  our app has a face only a mother would love... reluctantly.
+
+I went right to [Beta Issue 6](https://github.com/SCCapstone/Mesosphere/issues/74) started by commenting Posts.js and getting a grip on what I can add next. I've been testing only in the web browser for now. I'm sick of trying to fix software that doesn't run out of the box like our emulator. I next set out to add the upvote and downvote buttons. It's been a lot harder than I thought.
+
+As I've developed them, I've had to track JS, uhhhh... "pre-bundle" erorrs in my editor, Syntax errors in the terminal running expo-cli, really bad like nothing renders JSX errors in the webbrowser, and then console logs in the web browser for render-able but non-executable errors inside JS inside of JSX.
+
+My buttons don't work yet, I attempted to do them object oriented like Post was initially written. Carleigh also told me later she attempted the same exact thing. This would not work and was fundamentally wrong for... maybe just React, maybe JS entirely. Still unclear in my head.
+
+I attempted to write them as async functions, this did not work and was very technically challenging. I gave up trying to get past all the differnt kinds of errors.
+
+I attempted to write them using a custom state hook. This was a worse mistake. Later when meeting up again, we discussed what we know about hooks. Our app has one for the screens, written by... I think Kevin. He is unsure how he got it to work and won't touch it.
+So I spent a good amount of time researching Hooks, how they work, what they're fo- "oh wait this is the wrong tool for what I'm trying to do." Well I went back to trying async functions again. I spent a lot of time, slowly building up each piece of code and fixing every error as I went. Now my branch is not working, but it is stable, has no errors of any kind, and is very close to having working buttons.
+
+# 02/21 - 02/28, Week 7
