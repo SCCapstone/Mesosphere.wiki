@@ -49,3 +49,6 @@ Nearly finished Firebase data flow within the app and will now move to assist wi
 
 ## 2/11/2022
 Been assisting with interface and other connections between the front and back end. Watching it all come together! 
+
+## 2/18/2022
+One week to merge day! I've sewn up the Firebase backend for manipulating and removing user interactions with posts as well as ensuring continuity between the web rendering and the finished Android product.
