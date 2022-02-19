@@ -31,4 +31,6 @@ Attended in person meeting on friday and coded together. Made plans for delegati
 ### 2/6/2022
 Met in person on Friday, worked throughout the week to create new screens for User settings to have the ability to change display name, password, and bio. Working with Cole to update user profile's settings through firebase. 
 ### 2/13/2022
-Corresponded to messages in the discord. Worked on and completed aesthetics surrounding screens where user is able to change password, display name, and bio. Will work with Cole to link changes within firebase. 
+Corresponded to messages in the discord. Worked on and completed aesthetics surrounding screens where user is able to change password, display name, and bio. Will work with Cole to link changes within firebase. Did not attend in-person meeting on Friday.
+### 2/20/2022
+Met virtually on Wednesday and in-person on Friday. Cole integrated my changes from my user branch and tested them. During the in-person meeting, I worked on creating front-end changes for a new screen so that the user will be able to view their local data. I implemented a back button also for the screens where the user changed any aspect of their profile in case they change their mind.
