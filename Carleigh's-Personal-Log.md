@@ -62,3 +62,6 @@ Additionally, I finished fully formatting our posts screen to contain our upvote
 
 # 2/13-2/19
 Worked on more beta issues assigned to me, Adam and I double teamed the scoring variable updates. I fixed the interaction with the post screen and posts screen so that it was more aesthetically pleasing and more user friendly. Adam and I merged our branches into beta-testing-gazdecki and are preparing to merge our branch with divine's branch which will have the majority of the other updated code and beta issues. Then we will merge everything into Kevin's branch, fix the merge conflicts, errors and be finished! Super excited to see how things work out!
+
+# 2/20-2/26
+FIXED THE NETWORK PAGE BUG. Now to reinsert the change of the score when we press the buttons...if this works out without breaking, Adam and I finished our beta release issues!! Very proud of how the new aesthetic of posts came out and loving the calm colors that are really engaging. We're planning a follow-up meeting for Thursday and then our merge meeting Friday. Things should go smoothly! Excited to finish implementing the color changes across all the components of our app and see it all put together. 
