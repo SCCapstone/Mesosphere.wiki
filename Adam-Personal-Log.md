@@ -87,7 +87,7 @@ On Friday, both my branch and Carleigh's were stable and were ready to merge tog
 
 We decided not to role back because my independent branch well... had the exact same behavior. Web browser good, emulator good for a couple minutes? ZERO errors or indications from any of our tools. The WORST part? Carleigh solved it this weekend by deleting every JSX comment I wrote. That's it. Some stupid part of our toolchain doesn't let any of us write comments inside of the markup sections. This is a big part of why out four hundred lines plus of screenGenerator.js isn't commented, it becomes unstable in our emulators???
 
-And before you think we're stupid and don't know how to comment, we looked up and tried placing them inside of text formatted tags, outside of text formatting tags. If we create an unused function: 
+And before you think we're stupid and don't know how to comment, we looked up and tried placing them inside of text formatted tags, outside of text formatting tags, other weird places, etc. If we create a completely uncalled function similar to: 
 ```
 function foo() {
   return ( {/* comment */} )
@@ -96,8 +96,17 @@ function foo() {
 This crashes our emulator if we wait a bit or just click around. Unbelievably annoying.
 
 # 02/21 - 02/28, Week 7
-This weekend, Monday, Tuesday were dedicated to other classes and mostly Linear Algebra Exam on Tuesday. I think I got a B+/A.
+This weekend, Monday, Tuesday were dedicated to other classes and mostly Linear Algebra Exam on Tuesday. I think I got a B+/A!
 
-On Thursday, I met up with just Cole and I decided I NEEDED to get the amulator working on my local system. Especially with it having different behavior than just the web browser version. I
+On Thursday, I met up with just Cole and I decided I NEEDED to get the emulator working on my local system. Especially with it having different behavior than the web browser version. After a lot of research, I got Android Studio's emulator almost working correctly on my system. It works in every regard except two:
+First, I can seem to force a specific apk to load? I can get React-Native to create new apks based off of the code on my system, I know where the file is, but the emulator keeps loading up and emulating an outdated apk from... idk where.
+Second, and more importantly, it's not usable. I actually got to show Cole `top` showing all four CPU cores at 100% and Mem: 7.68G/7.68G with only the emulator running an apk correctly. With some tunning I've reduced the cpu usage enough, but thrashed ram is thrashed ram. It's not usable on my system. After asking later, I do have the weekest computer in my group.
 
-This week was MERGE-WEEK! It's actually quite fun.
+After considering a couple different options for switching or changing systems in different ways, I had a brilliant realization. Screw the emulator, I have an S10 in my pocket. Past-Adam correctly configured and fixed Expo-Go so now I can't eject from Expo or run our Detox behavior tests unless I change something big...
+
+This week's meeting was MERGE-WEEK! It's actually quite fun getting everything to come together. After discussing different ways to get a bunch of branches into one we decided: Me and Caleigh's branches were so similar, we got them togethere last week. Work Cole's branch into main beceause it's them most similar to it. Then add the easiest to hardest branches into main.
+Doing this all at once with everyone there to answer questions, sit next to each other, and bug test inbetween worked great!
+
+Something important I did was move [Code Refactor](https://github.com/SCCapstone/Mesosphere/issues/71) out of our Beta Milestone. I hope you're not too mad at me, but we all agreed it was vague and not desirable in it's current form. I have edited it with explanation. I have also had a converstion with each of our groupmembers individualy about what "refactor" means to them, what QoL we each actually want from this. I think I have summarized and wrote clear-er and realistic goals to reach for. Also important to note is this kind of refactoring needs a unified and stable main to edit without making a merge hellscape.
+
+Another new enhancement for the future that I wrote up can be found [here](https://github.com/SCCapstone/Mesosphere/issues/79). We happened to think of it while chatting about the project, so I got it on paper while answering questions.
