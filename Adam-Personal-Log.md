@@ -83,4 +83,18 @@ I attempted to write them as async functions, this did not work and was very tec
 I attempted to write them using a custom state hook. This was a worse mistake. Later when meeting up again, we discussed what we know about hooks. Our app has one for the screens, written by... I think Kevin. He is unsure how he got it to work and won't touch it.
 So I spent a good amount of time researching Hooks, how they work, what they're fo- "oh wait this is the wrong tool for what I'm trying to do." Well I went back to trying async functions again. I spent a lot of time, slowly building up each piece of code and fixing every error as I went. Now my branch is not working, but it is stable, has no errors of any kind, and is very close to having working buttons.
 
+On Friday, both my branch and Carleigh's were stable and were ready to merge together. We did it locally on my machine, sitting next to each other to work through everything. My functionality and her organization and aesthetics came togethere great! Unfortunately we soon discovered the weirdest bug in this project to date. The code in my branch would work in the web browser, what I used for developing it. It would also work in the emulator on Carleigh's system for a couple minutes until it full crashes it without any error messages.
+
+We decided not to role back because my independent branch well... had the exact same behavior. Web browser good, emulator good for a couple minutes? ZERO errors or indications from any of our tools. The WORST part? Carleigh solved it this weekend by deleting every JSX comment I wrote. That's it. Some stupid part of our toolchain doesn't let any of us write comments inside of the markup sections. This is a big part of why out four hundred lines plus of screenGenerator.js isn't commented, it becomes unstable in our emulators???
+
+And before you think we're stupid and don't know how to comment, we looked up and tried placing them inside of text formatted tags, outside of text formatting tags. If we create an unused function: 
+`function foo() {
+  return ( {/* comment */} )
+}` This crashes our emulator if we wait a bit or just click around.
+
 # 02/21 - 02/28, Week 7
+This weekend, Monday, Tuesday were dedicated to other classes and mostly Linear Algebra Exam on Tuesday. I think I got a B+/A.
+
+On Thursday, I met up with just Cole and I decided I NEEDED to get the amulator working on my local system. Especially with it having different behavior than just the web browser version. I
+
+This week was MERGE-WEEK! It's actually quite fun.
