@@ -88,9 +88,12 @@ On Friday, both my branch and Carleigh's were stable and were ready to merge tog
 We decided not to role back because my independent branch well... had the exact same behavior. Web browser good, emulator good for a couple minutes? ZERO errors or indications from any of our tools. The WORST part? Carleigh solved it this weekend by deleting every JSX comment I wrote. That's it. Some stupid part of our toolchain doesn't let any of us write comments inside of the markup sections. This is a big part of why out four hundred lines plus of screenGenerator.js isn't commented, it becomes unstable in our emulators???
 
 And before you think we're stupid and don't know how to comment, we looked up and tried placing them inside of text formatted tags, outside of text formatting tags. If we create an unused function: 
-`function foo() {
+```
+function foo() {
   return ( {/* comment */} )
-}` This crashes our emulator if we wait a bit or just click around.
+}
+```
+This crashes our emulator if we wait a bit or just click around. Unbelievably annoying.
 
 # 02/21 - 02/28, Week 7
 This weekend, Monday, Tuesday were dedicated to other classes and mostly Linear Algebra Exam on Tuesday. I think I got a B+/A.
