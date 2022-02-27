@@ -52,3 +52,6 @@ Been assisting with interface and other connections between the front and back e
 
 ## 2/18/2022
 One week to merge day! I've sewn up the Firebase backend for manipulating and removing user interactions with posts as well as ensuring continuity between the web rendering and the finished Android product.
+
+## 2/25/2022
+It's been both fun and arduous getting merges together, but it's gone as painlessly as one could expect given that our branches were rather isolated and contained different features to get what we were working on to work. The biggest thing I'll take away from this project is how much I enjoy working with a team, and on web development especially. This week, it has been interesting learning more about Promises in JS and how they're resolved.
