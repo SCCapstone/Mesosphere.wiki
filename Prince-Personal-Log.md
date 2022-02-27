@@ -1,3 +1,10 @@
+### Week of 2/21/2022 
+* Worked to make Posts into a proper React Component
+* Fiddled with Score to get like/dislike logic working
+
+### Week of 2/14/2022 
+* Added network and friends functionality!
+
 ### Week of 2/6/2022 
 * Made friends screen grab Users from Firebase
 * Worked towards adding friends functionality
