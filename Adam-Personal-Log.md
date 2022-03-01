@@ -83,9 +83,9 @@ I attempted to write them as async functions, this did not work and was very tec
 I attempted to write them using a custom state hook. This was a worse mistake. Later when meeting up again, we discussed what we know about hooks. Our app has one for the screens, written by... I think Kevin. He is unsure how he got it to work and won't touch it.
 So I spent a good amount of time researching Hooks, how they work, what they're fo- "oh wait this is the wrong tool for what I'm trying to do." Well I went back to trying async functions again. I spent a lot of time, slowly building up each piece of code and fixing every error as I went. Now my branch is not working, but it is stable, has no errors of any kind, and is very close to having working buttons.
 
-On Friday, both my branch and Carleigh's were stable and were ready to merge together. We did it locally on my machine, sitting next to each other to work through everything. My functionality and her organization and aesthetics came togethere great! Unfortunately we soon discovered the weirdest bug in this project to date. The code in my branch would work in the web browser, what I used for developing it. It would also work in the emulator on Carleigh's system for a couple minutes until it full crashes it without any error messages.
+On Friday, both my branch and Carleigh's were stable and were ready to merge together. We did it locally on my machine, sitting next to each other to work through everything. My functionality and her organization and aesthetics came together great! Unfortunately we soon discovered the weirdest bug in this project to date. The code in my branch would work in the web browser, what I used for developing it. It would also work in the emulator on Carleigh's system for a couple minutes until it full crashes it without any error messages.
 
-We decided not to role back because my independent branch well... had the exact same behavior. Web browser good, emulator good for a couple minutes? ZERO errors or indications from any of our tools. The WORST part? Carleigh solved it this weekend by deleting every JSX comment I wrote. That's it. Some stupid part of our toolchain doesn't let any of us write comments inside of the markup sections. This is a big part of why out four hundred lines plus of screenGenerator.js isn't commented, it becomes unstable in our emulators???
+We decided not to role back because my independent branch well... had the exact same behavior. Web browser good, emulator good for a couple minutes? ZERO errors or indications from any of our tools. The WORST part? Carleigh solved it this weekend by deleting every JSX comment I wrote. That's it. Some stupid part of our toolchain doesn't let any of us write comments inside of the markup sections. This is a big part of why our four hundred lines plus of screenGenerator.js isn't commented, it becomes unstable in our emulators???
 
 And before you think we're stupid and don't know how to comment, we looked up and tried placing them inside of text formatted tags, outside of text formatting tags, other weird places, etc. If we create a completely uncalled function similar to: 
 ```
@@ -95,7 +95,7 @@ function foo() {
 ```
 This crashes our emulator if we wait a bit or just click around. Unbelievably annoying.
 
-# 02/21 - 02/28, Week 7
+# 02/21 - 02/27, Week 7
 This weekend, Monday, Tuesday were dedicated to other classes and mostly Linear Algebra Exam on Tuesday. I think I got a B+/A!
 
 On Thursday, I met up with just Cole and I decided I NEEDED to get the emulator working on my local system. Especially with it having different behavior than the web browser version. After a lot of research, I got Android Studio's emulator almost working correctly on my system. It works in every regard except two:
@@ -107,6 +107,10 @@ After considering a couple different options for switching or changing systems i
 This week's meeting was MERGE-WEEK! It's actually quite fun getting everything to come together. After discussing different ways to get a bunch of branches into one we decided: Me and Caleigh's branches were so similar, we got them togethere last week. Work Cole's branch into main beceause it's them most similar to it. Then add the easiest to hardest branches into main.
 Doing this all at once with everyone there to answer questions, sit next to each other, and bug test inbetween worked great!
 
-Something important I did was move [Code Refactor](https://github.com/SCCapstone/Mesosphere/issues/71) out of our Beta Milestone. I hope you're not too mad at me, but we all agreed it was vague and not desirable in it's current form. I have edited it with explanation. I have also had a converstion with each of our groupmembers individualy about what "refactor" means to them, what QoL we each actually want from this. I think I have summarized and wrote clear-er and realistic goals to reach for. Also important to note is this kind of refactoring needs a unified and stable main to edit without making a merge hellscape.
+Something important I did was move [Code Refactor](https://github.com/SCCapstone/Mesosphere/issues/71) out of our Beta Milestone. I hope you're not too mad at me, but we all agreed it was vague and not desirable in it's current form. I have edited it with explanation. I have also had a converstion with each of our group-members individualy about what "refactor" means to them, what QoL we each actually want from this. I think I have summarized and wrote clear-er and realistic goals to reach for. Also important to note is this kind of refactoring needs a unified and stable main to edit without making a merge hellscape.
 
 Another new enhancement for the future that I wrote up can be found [here](https://github.com/SCCapstone/Mesosphere/issues/79). We happened to think of it while chatting about the project, so I got it on paper while answering questions.
+
+# 02/28 - 03/06, Week 8
+
+//
