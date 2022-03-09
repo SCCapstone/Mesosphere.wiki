@@ -1,3 +1,10 @@
+### Week of 3/6/2022 
+* Spring Break 😠
+
+### Week of 2/28/2022 
+* Put up that dang apk!
+* Immediately made a new one to fix the multiple like/dislike via spamming bug 😓
+
 ### Week of 2/21/2022 
 * Worked to make Posts into a proper React Component
 * Fiddled with Score to get like/dislike logic working
