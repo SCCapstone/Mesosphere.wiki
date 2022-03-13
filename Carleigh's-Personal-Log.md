@@ -70,8 +70,6 @@ FIXED THE NETWORK PAGE BUG. Now to reinsert the change of the score when we pres
 We continued the merging of branches last weekend so that we would only need to discuss bugs and issues since Spring Break starts on the 6th.
 
 # 3/6-3/12
-We briefly discussed the bugs and issues posted and created RC1 issues to tackle. I felt most comfortable tackling a bug regarding our bottom bar (it will show briefly colors we used before we changed the color palette) and 
-
-
+We briefly discussed the bugs and issues posted and created RC1 issues to tackle. I felt most comfortable tackling a bug regarding our bottom bar (it will show briefly colors we used before we changed the color palette) and another bug regarding the text boxes and how a user must click directly into the middle of all text input boxes in order to add text. Looking forward to working through these bugs so that our app performs even better for users!
 
 # 3/13-3/19
