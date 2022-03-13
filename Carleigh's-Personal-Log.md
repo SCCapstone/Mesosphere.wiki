@@ -65,3 +65,13 @@ Worked on more beta issues assigned to me, Adam and I double teamed the scoring 
 
 # 2/20-2/26
 FIXED THE NETWORK PAGE BUG. Now to reinsert the change of the score when we press the buttons...if this works out without breaking, Adam and I finished our beta release issues!! Very proud of how the new aesthetic of posts came out and loving the calm colors that are really engaging. We're planning a follow-up meeting for Thursday and then our merge meeting Friday. Things should go smoothly! Excited to finish implementing the color changes across all the components of our app and see it all put together. 
+
+# 2/27-3/5
+We continued the merging of branches last weekend so that we would only need to discuss bugs and issues since Spring Break starts on the 6th.
+
+# 3/6-3/12
+We briefly discussed the bugs and issues posted and created RC1 issues to tackle. I felt most comfortable tackling a bug regarding our bottom bar (it will show briefly colors we used before we changed the color palette) and 
+
+
+
+# 3/13-3/19
