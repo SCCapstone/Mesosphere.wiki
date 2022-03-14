@@ -112,5 +112,22 @@ Something important I did was move [Code Refactor](https://github.com/SCCapstone
 Another new enhancement for the future that I wrote up can be found [here](https://github.com/SCCapstone/Mesosphere/issues/79). We happened to think of it while chatting about the project, so I got it on paper while answering questions.
 
 # 02/28 - 03/06, Week 8
+On Monday I began a branch dedicated to an enhancement I've had in my head but not on the issues page. We wanted to change the color scheme more easily. What I found was that Utility.js is a horrible, uncommented mess that actually NEEDS a refactor. I mean unused code, incorrectly used code, the inability to change anything easily. Additions from every teammate just being duct taped on to the end ever since Kevin let us in through the gates last semester.
 
-//
+This kind of code is labor intensive for very few lines added and removed. At least my commit messages are a flex. "what did you do?" "what didn't change?" I'm going to group this into the refactor for the release. This is just waiting for bugs to occur.
+
+Started stressing about a challenging Midterm project due the first couple of days of Spring Break. Unfortunately couldn't get back to touching this project for a while.
+
+In personal life news, my hot water heater went out on Saturday morning. I really hope the landlords fix it quick.
+
+# 03/07 - 03/13, Week 9
+I've become really stressed about the hot water not being fixed. This has made me supremely miserable. Google told me this is illegal in SC becoming uninhabitable after two weeks. Other than that Spring Break has been okay. I only had three professors make things due during the break this year.
+
+Didn't write any code.
+
+Oh wait, I did do some research and I'm going to pitch adding JSDoc to our project as part of the refactor. That way I could help my teammates out a ton with their development!
+
+# 03/14 - 03/20, Week 10
+This starts with day ten without hot water. There are zero clean dishes left in the kitchen. I regularly shower at other friend's places. I'm calling a lawyer on Monday morning.
+
+I am also freaking out about assignments in every class I didn't work on during break.
