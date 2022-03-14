@@ -140,8 +140,10 @@ Kinda stupid in hindsight.
 
 I had succeeded in my goals outsde of this class, I have taken my antidepressants every day and massively changed my personal health. Directly, I've become far more involved and contributed a lot more to the project. I've also consistantly updated my personal log with this progress every week for seven weeks in a row! 
 As progress goes, large gains always have small losses. I've lost my personal log streak over Spring Break. My next mistake was not closing this issue, again, before Spring Break when you reminded me to. I'm sorry, I really should have just checked my TODO list for this class. 
-Being at the top of the list is meaningless if you don't look.
-I'm sorry Dr. Vidal,
-I'm also sorry to my teammates who told me that was probably a bad idea. I'll listen next time.
+Being at the top of the list is meaningless if you don't look. 
+
+I'm sorry Dr. Vidal, 
+
+I'm also sorry to my teammates who told me that was probably a bad idea. I'll listen next time. 
 
 # 03/21 - 03/27, Week 11
