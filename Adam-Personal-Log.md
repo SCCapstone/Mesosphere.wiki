@@ -130,4 +130,18 @@ Oh wait, I did do some research and I'm going to pitch adding JSDoc to our proje
 # 03/14 - 03/20, Week 10
 This starts with day ten without hot water. There are zero clean dishes left in the kitchen. I regularly shower at other friend's places. I'm calling a lawyer on Monday morning.
 
-I am also freaking out about assignments in every class I didn't work on during break.
+I am also freaking out about assignments in every class but one I didn't work on during break.
+
+## Adressing Issue #51 "Update Personal Log"
+Okay, I've made a couple dumb mistakes here I'm going to take responsibility for and explain myself. 
+
+I really should have closed this issue back in November. Initially I had pushed it out of my mind out of shame. After the New Year break was over, I was no longer ashamed, and I had a plan for personal improvement. Part of this plan was a silly goal: I wanted to both be consistant with and lap myself in my personal log and contributions from last semester. After which, I would triumphantly close this issue while declaring myself "Personaly Improved!" directly to you Dr. Vidal. 
+Kinda stupid in hindsight. 
+
+I had succeeded in my goals outsde of this class, I have taken my antidepressants every day and massively changed my personal health. Directly, I've become far more involved and contributed a lot more to the project. I've also consistantly updated my personal log with this progress every week for seven weeks in a row! 
+As progress goes, large gains always have small losses. I've lost my personal log streak over Spring Break. My next mistake was not closing this issue, again, before Spring Break when you reminded me to. I'm sorry, I really should have just checked my TODO list for this class. 
+Being at the top of the list is meaningless if you don't look.
+I'm sorry Dr. Vidal,
+I'm also sorry to my teammates who told me that was probably a bad idea. I'll listen next time.
+
+# 03/21 - 03/27, Week 11
