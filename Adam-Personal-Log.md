@@ -132,7 +132,7 @@ This starts with day ten without hot water. There are zero clean dishes left in 
 
 I am also freaking out about assignments in every class but one I didn't work on during break.
 
-## Adressing Issue #51 "Update Personal Log"
+## Adressing [Issue #51](https://github.com/SCCapstone/Mesosphere/issues/51) "Update Personal Log"
 Okay, I've made a couple dumb mistakes here I'm going to take responsibility for and explain myself. 
 
 I really should have closed this issue back in November. Initially I had pushed it out of my mind out of shame. After the New Year break was over, I was no longer ashamed, and I had a plan for personal improvement. Part of this plan was a silly goal: I wanted to both be consistant with and lap myself in my personal log and contributions from last semester. After which, I would triumphantly close this issue while declaring myself "Personaly Improved!" directly to you Dr. Vidal. 
