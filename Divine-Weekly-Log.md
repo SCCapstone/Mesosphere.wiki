@@ -34,3 +34,9 @@ Met in person on Friday, worked throughout the week to create new screens for Us
 Corresponded to messages in the discord. Worked on and completed aesthetics surrounding screens where user is able to change password, display name, and bio. Will work with Cole to link changes within firebase. Did not attend in-person meeting on Friday.
 ### 2/20/2022
 Met virtually on Wednesday and in-person on Friday. Cole integrated my changes from my user branch and tested them. During the in-person meeting, I worked on creating front-end changes for a new screen so that the user will be able to view their local data. I implemented a back button also for the screens where the user changed any aspect of their profile in case they change their mind.
+## 2/27/2022
+We did the big merge during our Friday meeting. We spent a good bit of time together merging and going through the issues and finding things to be fixed. Main bugs were Post screen not working properly to which we found a temporary fix to assure that the connection between Firebase and the app worked and the time display on the posts. 
+## 3/6/2022
+Preparation for Spring Break - we didn't have a Friday Meeting. Sent updates through discord discussing bugs and issues. 
+## 3/13/2022
+Spring Break :)
