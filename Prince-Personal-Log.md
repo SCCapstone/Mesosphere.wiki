@@ -1,3 +1,6 @@
+### Week of 3/13/2022 
+* Fixed a couple of bugs for RC1!
+
 ### Week of 3/6/2022 
 * Spring Break 😠
 
