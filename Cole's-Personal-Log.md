@@ -55,3 +55,6 @@ One week to merge day! I've sewn up the Firebase backend for manipulating and re
 
 ## 2/25/2022
 It's been both fun and arduous getting merges together, but it's gone as painlessly as one could expect given that our branches were rather isolated and contained different features to get what we were working on to work. The biggest thing I'll take away from this project is how much I enjoy working with a team, and on web development especially. This week, it has been interesting learning more about Promises in JS and how they're resolved.
+
+## 3/18/2022
+Working with the team over this past week to resolve bugs from the Beta release and adding features to arrive at a well-rounded, good experience for the user including notifications, straightforward friending, better interface, remote login, auto login, etc. Troubleshooting these has been a departure from programming for Beta in which we're closing up loose ends now, it's encouraging and revealing about the later stages of app development.
