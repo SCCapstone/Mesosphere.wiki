@@ -40,3 +40,5 @@ We did the big merge during our Friday meeting. We spent a good bit of time toge
 Preparation for Spring Break - we didn't have a Friday Meeting. Sent updates through discord discussing bugs and issues. 
 ## 3/13/2022
 Spring Break :)
+## 3/21/2022
+Discussed upcoming changes and who would be working on what for upcoming deadline. Missed meeting on Friday.
