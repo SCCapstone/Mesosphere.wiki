@@ -74,3 +74,7 @@ We briefly discussed the bugs and issues posted and created RC1 issues to tackle
 
 # 3/13-3/19
 During our weekly meeting yesterday I was able to tackle one of my RC1 issues, #92. I committed the code change and then forgot to include the 'closes #' so I re-committed twice and it still didn't grab the proper thing. So alas, I closed the commit without it actually grabbing the changes I made. I felt comfortable with these two RC1 issues and very comfortable pitching in and aiding my group members with the notification system we're preparing to create!
+
+# 3/20-3/26
+Fixed the bottom bar glitch...issue #93. For some reason, my machine didn't git pull correctly so I had to commit twice but I did include the correct syntax to properly close an issue while committing. 
+
