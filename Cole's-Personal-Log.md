@@ -58,3 +58,6 @@ It's been both fun and arduous getting merges together, but it's gone as painles
 
 ## 3/18/2022
 Working with the team over this past week to resolve bugs from the Beta release and adding features to arrive at a well-rounded, good experience for the user including notifications, straightforward friending, better interface, remote login, auto login, etc. Troubleshooting these has been a departure from programming for Beta in which we're closing up loose ends now, it's encouraging and revealing about the later stages of app development.
+
+## 3/25/2022
+Revising auto/remote login with the team to get us ever closer to the milestone! Currently switching our login system over to remote which requires some refactoring of how users are parsed and what's being pulled from Firestore.
