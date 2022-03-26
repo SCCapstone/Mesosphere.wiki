@@ -1,3 +1,6 @@
+### Week of 3/20/2022 
+* Finished up the last of my issues for RC1. Local storage and sorting/refreshing should be functional.
+
 ### Week of 3/13/2022 
 * Fixed a couple of bugs for RC1!
 
