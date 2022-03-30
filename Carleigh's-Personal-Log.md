@@ -78,3 +78,5 @@ During our weekly meeting yesterday I was able to tackle one of my RC1 issues, #
 # 3/20-3/26
 Fixed the bottom bar glitch...issue #93. For some reason, my machine didn't git pull correctly so I had to commit twice but I did include the correct syntax to properly close an issue while committing. So in pulling twice/committing twice, the code updated on my machine after adding the bottom bar glitch fix and ended up pushing Kevin's code that he had written as my own. Kevin fixed his issues separately and the only code I added was issue #93 and that commit (one line). I did apologize for my mishap! Sorry guys!
 
+
+# 3/27-4/02
