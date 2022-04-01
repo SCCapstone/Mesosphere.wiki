@@ -61,3 +61,6 @@ Working with the team over this past week to resolve bugs from the Beta release 
 
 ## 3/25/2022
 Revising auto/remote login with the team to get us ever closer to the milestone! Currently switching our login system over to remote which requires some refactoring of how users are parsed and what's being pulled from Firestore.
+
+## 4/1/2022
+Merged autologin and added the last bits of functionality we needed! This week, I finished up notifications and put the finishing touches on remote and automatic login. About to place the 0.9 tag!
