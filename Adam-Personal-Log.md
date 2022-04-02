@@ -132,13 +132,13 @@ This starts with day ten without hot water. There are zero clean dishes left in 
 
 I am also freaking out about assignments in every class but one I didn't work on during break.
 
-## Adressing [Issue #51](https://github.com/SCCapstone/Mesosphere/issues/51) "Update Personal Log"
+## Addressing [Issue #51](https://github.com/SCCapstone/Mesosphere/issues/51) "Update Personal Log"
 Okay, I've made a couple dumb mistakes here I'm going to take responsibility for and explain myself. 
 
-I really should have closed this issue back in November. Initially I had pushed it out of my mind out of shame. After the New Year break was over, I was no longer ashamed, and I had a plan for personal improvement. Part of this plan was a silly goal: I wanted to both be consistant with and lap myself in my personal log and contributions from last semester. After which, I would triumphantly close this issue while declaring myself "Personaly Improved!" directly to you Dr. Vidal. 
+I really should have closed this issue back in November. Initially I had pushed it out of my mind out of shame. After the New Year break was over, I was no longer ashamed, and I had a plan for personal improvement. Part of this plan was a silly goal: I wanted to both be consistent with and lap myself in my personal log and contributions from last semester. After which, I would triumphantly close this issue while declaring myself "Personally Improved!" directly to you Dr. Vidal. 
 Kinda stupid in hindsight. 
 
-I had succeeded in my goals outsde of this class, I have taken my antidepressants every day and massively changed my personal health. Directly, I've become far more involved and contributed a lot more to the project. I've also consistantly updated my personal log with this progress every week for seven weeks in a row! 
+I had succeeded in my goals outside of this class, I have taken my antidepressants every day and massively changed my personal health. Directly, I've become far more involved and contributed a lot more to the project. I've also consistently updated my personal log with this progress every week for seven weeks in a row! 
 As progress goes, large gains always have small losses. I've lost my personal log streak over Spring Break. My next mistake was not closing this issue, again, before Spring Break when you reminded me to. I'm sorry, I really should have just checked my TODO list for this class. 
 Being at the top of the list is meaningless if you don't look. 
 
@@ -147,3 +147,23 @@ I'm sorry Dr. Vidal,
 I'm also sorry to my teammates who told me that was probably a bad idea. I'll listen next time. 
 
 # 03/21 - 03/27, Week 11
+I was able to thoroughly complete part of Issue #71 later in the week. Part of this QoL refactor is that a lot of broken styles, broken parts of styles have been removed. Also, color themes are unified across the app, adding new ones and swapping them in and out is is significantly less time consuming and nice.
+Although the time we have for this project isn't enough, potentially in the future we could add this as a new user feature. Allowing users to make their own color palettes and customize to their own liking. Forget Light vs Dark mode. Change the colors of everything to whatever form of contrast or color-blindness you need.
+I was able to pull main into my branch, test, bugfix and test everything again before merging easily back into main.
+
+On Friday during our team meeting we discussed adding new items to our refactor list. I don't like it, but I can come up with coding ideas faster than I can implement them into the project. We decided not to add more things to the enhancement issue being there are other more important features to implement first. We're also keeping these ideas bouncing around in conversations and meetings though.
+
+# 03/28 - 04/03, Week 12
+So most of our group uses Android SDK's integration with an Android Emulator. Even after lengthy setup and troubleshooting my laptop just can't run the emulator in a reasonable fashion. Four slow cores, 8Gb of RAM, a second battery, and a broken keyboard... my laptop is neither form nor function. Instead I use Expo's bundling and downloading feature with its Expo Go app for "emulation" on my own Galaxy S10. I explain all this to say eventually... I went to work on the project with a dead phone and no charger.
+I attempted to spin up Expo's locally bundled and hosted web browser version. With React-Native's motto and purpose being able to have the same code work on multiple very different platforms, I wanted to see if it would work. It failed miserably. It had multiple error messages and crashes on different steps in the process. I spent some time debugging and fixing each of these issues until it was bootable but buggy on browser. I realized this was a waste of time and I needed to work on other assignments instead. So I create a Dead-On-Arrival branch named Browser-Suffering with some of the browser specific changes pushed to the repo. Just in case my team needs them.
+
+Me and Carleigh have been brainstorming ideas of how to approach the notifications issue together. We spent time in-between classes discussing aesthetics, what functions we specifically needed to play with, and how the users might... be notified without too much change to our current structure. Unfortunately we both have been texting back and forth about our busy schedule for the weekend and the early part of the week up until Wednesday. Just the day before, Cole and Kevin beat us to the punchline and completed multiple challenging issues in the project. Dang it guys.
+I spent a lot of time staring at the code during my lectures instead of paying attention because I wanted to solve that when I finally finished my other assignments. It sucks that I spent so much thinking on something that resulted in nothing.
+
+This Friday me and Carleigh met up again for our split up team meetings that worked with all our busy schedules. We decided that because the refactor is our QoL enhancement, we could add more non-features to the todo list. We won't be able to get them done before RC1, but they might come in hand to solve bugs that come in from testing. We also wanted to get a lot of the group's ideas down in writing before we forget them all.
+
+We also starting discussing "bugs" differently. Rather than saying a feature not working is a bug, we've started calling anything that would annoy a user a bug. Weird visuals, laggy interactions, warnings, other things that work but not the best.
+
+Something I need to do this weekend is edit the README to specify to the incoming bug-testers that we don't support web-browser. This is mentioned somewhere else in writing but needs to be clarified. If I do find the extra time, I would also like to install the emulator on a clean windows system and try to guess the pitfalls testers may fall into. That way I can already troubleshoot and point them in the right direction.
+
+# 04/04 - 04/10, Week 13
