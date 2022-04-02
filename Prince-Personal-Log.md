@@ -1,3 +1,6 @@
+### Week of 3/27/2022 
+* Helped develop the notifications system for the finishing touches of RC1!
+
 ### Week of 3/20/2022 
 * Finished up the last of my issues for RC1. Local storage and sorting/refreshing should be functional.
 
