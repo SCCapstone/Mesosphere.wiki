@@ -79,4 +79,7 @@ During our weekly meeting yesterday I was able to tackle one of my RC1 issues, #
 Fixed the bottom bar glitch...issue #93. For some reason, my machine didn't git pull correctly so I had to commit twice but I did include the correct syntax to properly close an issue while committing. So in pulling twice/committing twice, the code updated on my machine after adding the bottom bar glitch fix and ended up pushing Kevin's code that he had written as my own. Kevin fixed his issues separately and the only code I added was issue #93 and that commit (one line). I did apologize for my mishap! Sorry guys!
 
 
-# 3/27-4/02
+# 3/27-4/09
+The past two weeks, I helped where necessary and did some light brainstorming with Adam on the notifications system. Last week, we met and discussed very minor bugs that didn't break the app but were worth mentioning and pointing out in case we had enough time to fix those for our 1.0 release without adding more code since the 'feature freeze' is in effect. This week, we discussed in Discord our plan to tackle the Quality Assurance and opted to skip our weekly meeting
+
+# 4/10-4/15
