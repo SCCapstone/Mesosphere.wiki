@@ -1,3 +1,6 @@
+### Week of 4/3/2022 
+* Did some QA testing for Mind404
+
 ### Week of 3/27/2022 
 * Helped develop the notifications system for the finishing touches of RC1!
 
