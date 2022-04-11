@@ -42,3 +42,9 @@ Preparation for Spring Break - we didn't have a Friday Meeting. Sent updates thr
 Spring Break :)
 ## 3/21/2022
 Discussed upcoming changes and who would be working on what for upcoming deadline. Missed meeting on Friday.
+## 3/27/2022
+Worked minimally on making unit & behavioral tests for Mesosphere. Researching mocking using jest as to not upload test accounts to firebase. Missed Meeting.
+## 4/3/2022
+Missed Meeting. 
+## 4/10/2022
+Did not do anything.
