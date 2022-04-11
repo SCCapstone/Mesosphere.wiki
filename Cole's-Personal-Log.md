@@ -64,3 +64,6 @@ Revising auto/remote login with the team to get us ever closer to the milestone!
 
 ## 4/1/2022
 Merged autologin and added the last bits of functionality we needed! This week, I finished up notifications and put the finishing touches on remote and automatic login. About to place the 0.9 tag!
+
+## 4/8/2022
+Began looking at our team's assigned repo this week and taking notes on any issues I've found, will be pushing issues pertaining to any bugs or undefined behavior. 
