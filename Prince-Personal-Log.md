@@ -1,5 +1,6 @@
 ### Week of 4/10/2022 
 * Did our own QA testing since the kanye west fan club did not lift us up
+* Turned attention to behavioral tests!
 
 ### Week of 4/3/2022 
 * Did some QA testing for Mind404
