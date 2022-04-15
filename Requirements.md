@@ -12,7 +12,7 @@ NOTE: ~~struckthrough~~ requirements are those which went unfulfilled or had to 
         ~~1. Users are able to see others' status (online/offline).~~   
     1. Users must be able to [view friends' posts.](https://github.com/SCCapstone/Mesosphere/wiki/Network-Screens#network-screen---post-view)  
     ~~1. Users must be able to [direct message other users.](https://github.com/SCCapstone/Mesosphere/wiki/Friends-Screens#direct-messaging)~~  
-    ~~1. Users must be able to block or remove other users.~~  
+    1. Users must be able to remove ~~or remove other users.~~  
     ~~1. Users must be able to [modify node visibility.](https://github.com/SCCapstone/Mesosphere/wiki/User-Screens#node-settings)~~  
         ~~1. Users must be able to choose if they can be added by mutual friends.~~  
 4. Users must be able to [post to the network.](https://github.com/SCCapstone/Mesosphere/wiki/Post-Screens#post-to-network)  
