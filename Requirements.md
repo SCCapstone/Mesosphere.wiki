@@ -1,4 +1,7 @@
 # Requirements  
+
+NOTE: ~~struckthrough~~ requirements are those which went unfulfilled or had to be dropped from the project as the scope narrowed.
+
 1. User must be able to log in.  
     1. User must be able to log in with a username and passphrase.  
     1. User accounts must be tied to a unique Mesosphere ™️ ID.  
@@ -73,5 +76,3 @@ Proof of Concepts issues are listed here (and numbered) for ease of access.
 
 7. [#36](https://github.com/SCCapstone/Mesosphere/issues/36) P2P Data Flow.  
 8. [#9](https://github.com/SCCapstone/Mesosphere/issues/9) Publish!
-
-NOTE: ~~struckthrough~~ requirements are those which went unfulfilled or had to be dropped from the project as the scope narrowed.
