@@ -83,4 +83,8 @@ Fixed the bottom bar glitch...issue #93. For some reason, my machine didn't git 
 The past two weeks, I helped where necessary and did some light brainstorming with Adam on the notifications system. Last week, we met and discussed very minor bugs that didn't break the app but were worth mentioning and pointing out in case we had enough time to fix those for our 1.0 release without adding more code since the 'feature freeze' is in effect. This week, we discussed in Discord our plan to tackle the Quality Assurance and opted to skip our weekly meeting
 
 # 4/10-4/15
-Ran some quality assurance testing for Mind404, I haven't found any other bugs besides those found and marked by Cole and Kevin! Their app looks great!
+Ran some quality assurance testing for Mind404, I haven't found any other bugs besides those found and marked by Cole and Kevin! The Grubber app looks great! 
+
+During our meeting on Friday, we discussed running our own QA testing, what needed to be finished up for our 1.0 Release, discussed our website and a few other things. I was unable to assist with the QA testing, for some reason, my emulator was refusing to cooperate (will be getting this fixed asap). But that aside, looking forward to helping with our finalizations as we wrap up the app and finish out the course!
+
+# 4/16-4/26
