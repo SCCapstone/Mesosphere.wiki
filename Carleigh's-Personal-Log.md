@@ -80,7 +80,7 @@ Fixed the bottom bar glitch...issue #93. For some reason, my machine didn't git 
 
 
 # 3/27-4/09
-The past two weeks, I helped where necessary and did some light brainstorming with Adam on the notifications system. Last week, we met and discussed very minor bugs that didn't break the app but were worth mentioning and pointing out in case we had enough time to fix those for our 1.0 release without adding more code since the 'feature freeze' is in effect. This week, we discussed in Discord our plan to tackle the Quality Assurance and opted to skip our weekly meeting
+The past two weeks, I helped where necessary and did some light brainstorming with Adam on the notifications system. Last week, we met and discussed very minor bugs that didn't break the app but were worth mentioning and pointing out in case we had enough time to fix those for our 1.0 release without adding more code since the 'feature freeze' is in effect. This week, we discussed in Discord our plan to tackle the Quality Assurance and opted to skip our weekly meeting.
 
 # 4/10-4/15
 Ran some quality assurance testing for Mind404, I haven't found any other bugs besides those found and marked by Cole and Kevin! The Grubber app looks great! 
@@ -88,3 +88,4 @@ Ran some quality assurance testing for Mind404, I haven't found any other bugs b
 During our meeting on Friday, we discussed running our own QA testing, what needed to be finished up for our 1.0 Release, discussed our website and a few other things. I was unable to assist with the QA testing, for some reason, my emulator was refusing to cooperate (will be getting this fixed asap). But that aside, looking forward to helping with our finalizations as we wrap up the app and finish out the course!
 
 # 4/16-4/26
+Today, 4/22, we met to discuss final assignments and to wrap up our 1.0 Release, Testing and discuss the Final Demo Video! We are meeting on Sunday to shoot our final demo video but that aside, Kevin was able to get our QA issues resolved. We tidied things up within the readme and Cole went ahead to submit the 1.0 Release! I am beyond thrilled at all the hardwork and dedication put in throughout the semester and it has been a true blessing to work with these guys the past year. It feels great to be that much closer to the finish line, with just the final demo video left to complete on Sunday!
