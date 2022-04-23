@@ -48,3 +48,7 @@ Worked minimally on making unit & behavioral tests for Mesosphere. Researching m
 Missed Meeting. 
 ## 4/10/2022
 Did not do anything.
+## 4/17/2022
+Met with team, worked on unit testing
+##4/24/2022
+Met with team, completed unit tests. Will record final demo.
