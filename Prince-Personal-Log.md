@@ -1,4 +1,8 @@
 ### Week of 4/10/2022 
+* Helped round out unit tests
+* Wrapped things up with the final presentation! 👯‍♂️ 
+
+### Week of 4/10/2022 
 * Did our own QA testing since the kanye west fan club did not lift us up
 * Finished off behavioral tests!
 
