@@ -169,17 +169,26 @@ Something I need to do this weekend is edit the README to specify to the incomin
 # 04/04 - 04/10, Week 13
 Ah shoot I never edited the readme, I also forgot my personal log. Sorry Dr. Vidal, I'm sure you get real sick of copy and pasting that issue for so many students over and over every year. I swear I'm paying attention to what's going on in this, but man my classes make me feel like I'm juggling.
 
-My entire weekend and week had me panicking over my Signals and Systems Midterm Demonstration. 
-222 midterm got me dying.
+My entire weekend and week had me panicking over my Signals and Systems Midterm Demonstration. Luckily it worked at the last second!
 
 # 04/11 - 04/17, Week 14
-fought with grubber
-stress testing
-helped carls with broken sys a bit.
+Meeting with our group again I saw that we tossed in about six issues for the other group's quality assurance. I decided to bang my head against it to _try_ and reach for that A+ twelve issues. Honestly I couldn't. I was really reaching but got us up to nine. My last issue was so silly and nit picky, I comment sorry for even bringing it up. They had a really well built and tested app.
+
+Another important thing we did was "stress testing" our server and app. We wanted to make sure no new or strange behavior shows up with our entire group of five make accounts, posting, and friending each other a bunch. Everything worked perfectly and there was nothing to worry about. We also managed to get all the nice screenshots and populated data for our webpage and future demo.
+A silly note: At the time it was hilarious to post React Error messages and joke posts like "[Object object]", but in retrospect it made our screenshots look kinda silly.
+
+Carleigh's local emulator has been having issues after someting updated? She hasn't been able to fix it for a bit, so I decided to take a crack at it. No idea. We get all kinds of weird errors from Node, React, and the emulator. I couldn't help her much.
+
+Finally we were a little worried about the group tasked with quality checking our app. They had a weekend left and hadn't started. I spent a little bit of goofing off time trying to find out who they are, what their project is, or if they even have access to our repo? You guys do a really good job of hiding that information. I did manage to find a link that lead to their repo, but everything was displayed as view-permission errors.
 
 # 04/18 - 04/24, Week 15
-tried to coordinate demo video. (failed)
-Made video.
+Sadly I was only able to sporadically visit my group. I overbooked myself with other group projects. They were finishing the website and the last silly unit tests, so my direct support wasn't critical. I did bring up the final demo video being due and we had to quickly coordinate it.
+
+We all had a busy weekend, but where able to set a time on Sunday. We all got it together, wrote and discussed our scripts, filmed, and Cole cut it all together!
 
 # 04/25 - 05/03, Finals Week
-(aaaaaaaaaaa!)
+Dr. Srihari sent out an email saying he's holding class on Reading day and not recording it. That's going in his evaluation.
+
+aaaaaaaaaaa! This might be the first semester in a long time I have passed every class, anti-depressants have literally fixed my brain.
+
+Have a good summer Dr. Vidal.
