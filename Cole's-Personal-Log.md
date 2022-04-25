@@ -66,4 +66,10 @@ Revising auto/remote login with the team to get us ever closer to the milestone!
 Merged autologin and added the last bits of functionality we needed! This week, I finished up notifications and put the finishing touches on remote and automatic login. About to place the 0.9 tag!
 
 ## 4/8/2022
-Began looking at our team's assigned repo this week and taking notes on any issues I've found, will be pushing issues pertaining to any bugs or undefined behavior. 
+Began looking at our team's assigned repo this week and taking notes on any issues I've found, will be pushing issues pertaining to any bugs or undefined behavior.
+
+## 4/15/2022
+Worked on finalizing 1.0 Release and fixing up any bugs that may have arisen! Looks like it's going to be just fine :)
+
+## 4/22/2022
+Final update. It has been a wild ride, and a part of me will miss it. If this is what working in industry will turn out to be like, I'd find it hard to believe. The final demonstration video is in the works and should be finished well before the deadline, in theory! I am thankful for the experience with many different things that this class gave me, and despite the stress and anxiety, I'm glad that I could have come away from this with more than before.
