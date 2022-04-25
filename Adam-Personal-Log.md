@@ -167,3 +167,19 @@ We also starting discussing "bugs" differently. Rather than saying a feature not
 Something I need to do this weekend is edit the README to specify to the incoming bug-testers that we don't support web-browser. This is mentioned somewhere else in writing but needs to be clarified. If I do find the extra time, I would also like to install the emulator on a clean windows system and try to guess the pitfalls testers may fall into. That way I can already troubleshoot and point them in the right direction.
 
 # 04/04 - 04/10, Week 13
+Ah shoot I never edited the readme, I also forgot my personal log. Sorry Dr. Vidal, I'm sure you get real sick of copy and pasting that issue for so many students over and over every year. I swear I'm paying attention to what's going on in this, but man my classes make me feel like I'm juggling.
+
+My entire weekend and week had me panicking over my Signals and Systems Midterm Demonstration. 
+222 midterm got me dying.
+
+# 04/11 - 04/17, Week 14
+fought with grubber
+stress testing
+helped carls with broken sys a bit.
+
+# 04/18 - 04/24, Week 15
+tried to coordinate demo video. (failed)
+Made video.
+
+# 04/25 - 05/03, Finals Week
+(aaaaaaaaaaa!)
